@@ -28,6 +28,14 @@ The catch: **the train has zero power.** All of the town's electricity has been 
 - **Iconic Swiss Touches:** Red Rhätische Bahn (RhB) train & overhead catenary, Scuol-Tarasp station signage, Motta Naluns gondola cabins, alpine hotel lobby/balconies.
 - **Easter Egg Inspiration:** *Batman: Arkham Origins – Cold, Cold Heart* (organic cryogenic compound lore, cryo-lab aesthetics, hidden Mr. Freeze / cryo-chamber nods).
 
+### Frozen Divinium & Element 115 Lore (Keeping Scuol Authentic)
+- **Scuol Village Stays Realistic:** Hotel Belaval, Scuol-Tarasp Station, the RhB train, and the gondola have **no open Element 115 pools**—the village looks like real snowy Switzerland plunged into a midnight blackout.
+- **Origin of the 115 (The Ruined Origins Robot in The Badlands):** Hidden behind a mountain ridge out of sight from Scuol lies **The Badlands**, where a **ruined Origins Giant Robot** broke free / leaked raw **Element 115**.
+- **The Collapsed Mineshaft & Badlands Mixing Chamber:**
+  - Deep inside the **Underground Cryo-Lab**, an inaccessible, **broken-down lore mineshaft** hints at how the scientists originally tunneled out toward The Badlands.
+  - Right next to the ruined Origins Robot sits a **smaller Field Mixing Chamber**—built intentionally away from the main lab for safety while scientists **gathered intel on the robot** (scaffolding, floodlights, research clipboards) and mixed its raw Element 115 with their **organic cryogenic compound** to synthesize **Frozen Divinium**.
+- **Why Frozen Divinium Doesn't Auto-Pack-a-Punch Everything:** Frozen Divinium acts as a specialized supercooled fuel/catalyst—it only reacts with cryo-engineered or 115-resonant hardware (`Subzero Kelvin`, the `Iced Gat` conversion kit, the `Ice Staff` freezer crystal, Lab `Quick Revive`, and `Ms. Frozen`'s containment core). Regular weapons still use **Pack-a-Punch** at Motta Naluns.
+
 ### Design Philosophy: Casual-Friendly, Fair Challenge (No Guide Required!)
 - **Target Pacing:**
   - **Main Quest Only:** ~**40 minutes** (focused, zero filler).
@@ -115,7 +123,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 ## 5. Gameplay Systems (To Be Designed)
 
 ### Core Map Tool: The **Frozen Divinium Syringe** *(Reusable Quest Item)*
-- **Concept:** A sleek Swiss lab **Cryo-Syringe / Extraction Vial** found in the Underground Lab (or a scientist's briefcase) that can be **refilled with Frozen Divinium** at cryo-vats / crystal veins in the lab.
+- **Concept:** A sleek Swiss lab **Cryo-Syringe / Extraction Vial** found in the Underground Lab / Badlands Mixing Chamber that can be **refilled with Frozen Divinium** at the **Badlands Mixing Chamber** *(near the ruined Origins Robot)* or piped cryo-vats in the Lab.
 - **Why It's Smart (Design + BO3 Scripting):** One shared, easy-to-script mechanic (`has_frozen_divinium`) ties together the **Main Quest**, **Wonder Weapon upgrades**, and **Side Easter Eggs** without HUD clutter or redundant scripting:
   - Fuel the **`Subzero Kelvin`** prototype core.
   - Infuse the **`Blundergat` → `Iced Gat`** conversion kit.

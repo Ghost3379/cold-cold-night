@@ -1,0 +1,98 @@
+# Cold, Cold Night — Master Content List
+
+Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Mystery Box Weapon**, and **Special Wonder Weapon** planned for **Cold, Cold Night**.
+
+---
+
+## 1. Quests
+
+### Main Quest (~40 min — Casual & Readable)
+- [ ] **Turn On Minimal Power** — Flip the Valley Power Switch in Scuol-Tarasp's Power Room; inspect the Grid Map Screen showing power rerouted to Motta Naluns.
+- [ ] **Ascend to Motta Naluns** — Board the powered gondola up to the Mountain Station *(unlocks Pack-a-Punch)*.
+- [ ] **Infiltrate the Underground Cryo-Lab** — Follow the high-voltage conduits underground and uncover the Frozen Divinium experiments.
+- [ ] **Forge the `Subzero Kelvin`** — Complete the Cryo-Lab workbench & server sequence to claim the Hero Wonder Weapon.
+- [ ] **Free `Ms. Frozen` *(Subject N-0RA)*** — Survive the 3-phase Cryo-Containment encounter and siphon the unstable Frozen Divinium out of her *without killing her*.
+- [ ] **Restore Power & Escape on the RhB Train** — Take Ms. Frozen's train part back down to the newly powered Scuol-Tarasp Station, repair the locomotive, survive the boarding holdout, and escape through the alpine tunnel.
+
+### Wonder Weapon Quests (4-Player Co-Op)
+- [ ] **`Subzero Kelvin` *(Core)*** — Inject Frozen Divinium at the Lab Workbench → activate Lab Servers in sequence → servers burn out → claim weapon.
+- [ ] **`Blundergat` → `Iced Gat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Frozen Divinium Syringe at the conversion bench.
+- [ ] **`Ice Staff` *(Stretch Goal)*** — Fill Cryo-Canister & freeze it in the Lab Freezer for a few rounds → scavenge 2 parts from the ruined Origins Robot in the Badlands → combine with Ice Crystal.
+- [ ] **`Wolf Bow` *(Stretch Goal)*** — Find old bow by abandoned ski lift → dip in Frozen Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden mountain cave.
+
+### Side Quests & Easter Eggs
+- [ ] **Quick Revive Refuel** — Refill the Lab Quick Revive machine with Frozen Divinium after 3 buys to unlock 3 more buys per player.
+- [ ] **Musical Easter Egg** — *[TBD — 3 hidden interactables around Scuol / Lab]*
+- [ ] ***Cold, Cold Heart* Lore Nods** — *[TBD — hidden cryo-lab props / memos]*
+
+---
+
+## 2. Pickup & Quest Items
+
+| Item | Category | Where Found / Obtained | Used For |
+| :--- | :--- | :--- | :--- |
+| **Frozen Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Iced Gat`, `Quick Revive` refuel, and cryo-quest steps |
+| **RhB Traction Core / Train Part** | Main Quest | Gifted by **Ms. Frozen** after freeing her | Repairs the red RhB locomotive at Scuol-Tarasp Station |
+| **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Iced Gat` |
+| **Cooling Case** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Iced Gat` |
+| **Cryo-Canister** | WW Quest | Underground Cryo-Lab | Filled with Frozen Divinium & placed in Lab Freezer to make the **Ice Crystal** |
+| **Ice Crystal** | WW Quest | Lab Cryo-Freezer *(after freezing a few rounds)* | Core crystal for assembling the **Ice Staff** |
+| **Origins Robot Staff Part #1** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
+| **Origins Robot Staff Part #2** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
+| **Weathered Base Bow** | WW Quest | Near the old abandoned ski lift *(Motta Naluns)* | Dipped in Frozen Divinium to start the **Wolf Bow** hunt |
+
+*(Additional Main Quest pickups such as Valley Power / Gondola fuses or Train relays: `[TBD]`)*
+
+---
+
+## 3. Perks (10 Total — Unlimited Perk Limit)
+
+> **Perk Limit:** **NONE** — Buy all 10 freely. *(Deadshot Daiquiri intentionally excluded.)*
+
+| # | Perk | Map-Specific Tweaks / Notes | Location |
+| :-: | :--- | :--- | :--- |
+| 1 | **Juggernog** | Classic health boost | *[TBD]* |
+| 2 | **Speed Cola** | Fast reload & interact speed | *[TBD]* |
+| 3 | **Double Tap 2.0** | Faster fire rate & 2× bullet damage | *[TBD]* |
+| 4 | **Stamin-Up** | Sprint speed & endurance for valley/mountain traversal | *[TBD]* |
+| 5 | **Widow's Wine** | Defensive web-grenade stun & blast on hit | *[TBD]* |
+| 6 | **Electric Cherry** | Electric reload shockwave *(power-grid theme)* | *[TBD]* |
+| 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Divinium pits & Badlands deep snow) | *[TBD]* |
+| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Divinium after 3 buys | **Underground Cryo-Lab** |
+| 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Divinium**; cold Divinium mist chills you so zombies can't sense your heat | *[TBD]* |
+| 10 | **Mule Kick** | **QoL Rework:** Icon **glows** when 3rd gun is equipped; **Weapon Stashes** let you reorder or share guns with teammates; **kept on revive** | *[TBD]* |
+
+---
+
+## 4. Special Wonder Weapons
+
+| # | Weapon | Pack-a-Punch Name | Scope | Special Mechanic |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Sleek single-shot Swiss piercing cryo-pistol (infinite damage); normal `RMB` ADS automatically siphons Frozen Divinium from zombies/boss to refill ammo |
+| 2 | **`Blundergat` → `Iced Gat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Divinium; heavy cryo-buckshot + freezing floor frost zones |
+| 3 | **`Ice Staff`** | **`Ull's Arrow`** *(classic)* | **Stretch (Co-Op)** | Glacier blizzard AoE & area denial |
+| 4 | **`Wolf Bow`** | **`Kreeaho'ahm nal Ahmhogaroc`** *(classic)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer & knockback |
+
+---
+
+## 5. Weapon Sandbox & Mystery Box ("Chest") Weapons
+
+> **Weapon Pack Direction:** **Black Ops Cold War (BOCW)** *(No futuristic 2065 BO3 guns — fits the 1980s/European Swiss alpine + secret underground cryo-lab aesthetic! Easy to drop in via TheSkyeLord's BOCW Weapon Pack for BO3 Mod Tools.)*
+
+### Starting Weapon
+- **1911** *(Classic sidearm — pairs great with Cryo-Buffed PHD if given explosive PaP, or classic BOCW **Pain**)*
+
+### Confirmed Box Wonder Weapon
+- [x] **Blundergat** *(upgradable to **`Iced Gat`**)*
+
+### Mystery Box & Wallbuy Pool *(Black Ops Cold War — Curated Starter Roster, Easy to Tweak)*
+- **Assault Rifles:** XM4, AK-47, Krig 6, FARA 83, Groza, C58, QBZ-83
+- **SMGs:** MP5, AK-74u, PPSh-41, MAC-10, Bullfrog, LC10, Milano 821, OTs 9
+- **Tactical Rifles:** AUG, M16, CARV.2, DMR 14
+- **Shotguns:** Gallo SA12 *(SPAS-12)*, Hauer 77, Streetsweeper
+- **LMGs:** Stoner 63, RPD, MG 82, M60
+- **Sniper Rifles:** **Swiss K31** *(authentic Swiss rifle — great Hotel/Station wallbuy!)*, LW3 - Tundra, Pelington 703, ZRG 20mm
+- **Pistols:** 1911, Magnum, Diamatti, AMP63
+- **Launchers / Specials:** M79 Thumper *(insane with Cryo-Buffed PHD!)*, RPG-7, Ballistic Knife *(or Crossbow)*
+- **Tacticals:** *[TBD — e.g. Monkey Bombs, Gersh / Cryo-Singularity Grenade, Kazimir]*
+
