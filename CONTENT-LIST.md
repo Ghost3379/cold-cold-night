@@ -51,16 +51,18 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 | # | Perk | Map-Specific Tweaks / Notes | Location |
 | :-: | :--- | :--- | :--- |
-| 1 | **Juggernog** | Classic health boost | *[TBD]* |
-| 2 | **Speed Cola** | Fast reload & interact speed | *[TBD]* |
-| 3 | **Double Tap 2.0** | Faster fire rate & 2× bullet damage | *[TBD]* |
-| 4 | **Stamin-Up** | Sprint speed & endurance for valley/mountain traversal | *[TBD]* |
-| 5 | **Widow's Wine** | Defensive web-grenade stun & blast on hit | *[TBD]* |
-| 6 | **Electric Cherry** | Electric reload shockwave *(power-grid theme)* | *[TBD]* |
-| 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Divinium pits & Badlands deep snow) | *[TBD]* |
-| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Divinium after 3 buys | **Underground Cryo-Lab** |
-| 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Divinium**; cold Divinium mist chills you so zombies can't sense your heat | *[TBD]* |
-| 10 | **Mule Kick** | **QoL Rework:** Icon **glows** when 3rd gun is equipped; **Weapon Stashes** let you reorder or share guns with teammates; **kept on revive** | *[TBD]* |
+| 1 | **Juggernog** | Classic health boost | **Upper:** Motta Naluns Restaurant |
+| 2 | **Speed Cola** | Fast reload & interact speed | **Lower:** Selecta machine on parking lot |
+| 3 | **Double Tap 2.0** | Faster fire rate & 2× bullet damage | **Lower:** Outdoor Bar |
+| 4 | **Stamin-Up** | Sprint speed & endurance for valley/mountain traversal | **Upper:** Zauberteppich |
+| 5 | **Widow's Wine** | Defensive web-grenade stun & blast on hit | **Lower:** Inside Hotel Belaval Restaurant |
+| 6 | **Electric Cherry** | Electric reload shockwave *(power-grid theme)* | **Lower:** Valley Power Room *(near RhB)* |
+| 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Divinium pits & Badlands deep snow) | **Lower:** Before entering Gondola |
+| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Divinium after 3 buys | **Upper:** Underground Cryo-Lab |
+| 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Divinium**; cold Divinium mist chills you so zombies can't sense your heat | **Upper:** Main Underground Cryo-Lab |
+| 10 | **Mule Kick** | **QoL Rework:** Icon **glows** when 3rd gun is equipped; **Weapon Stashes** let you reorder or share guns with teammates; **kept on revive** | **Upper:** Badlands Mixing Chamber |
+
+*(GobbleGum Machine: **Lower** — Outdoor Bar; additional spots TBD.)*
 
 ---
 
