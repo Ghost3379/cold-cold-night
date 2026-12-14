@@ -34,7 +34,7 @@ The catch: **the train has zero power.** All of the town's electricity has been 
 - **The Collapsed Mineshaft & Badlands Mixing Chamber:**
   - Deep inside the **Underground Cryo-Lab**, an inaccessible, **broken-down lore mineshaft** hints at how the scientists originally tunneled out toward The Badlands.
   - Right next to the ruined Origins Robot sits a **smaller Field Mixing Chamber**—built intentionally away from the main lab for safety while scientists **gathered intel on the robot** (scaffolding, floodlights, research clipboards) and mixed its raw Element 115 with their **organic cryogenic compound** to synthesize **Frozen Divinium**.
-- **Why Frozen Divinium Doesn't Auto-Pack-a-Punch Everything:** Frozen Divinium acts as a specialized supercooled fuel/catalyst—it only reacts with cryo-engineered or 115-resonant hardware (`Subzero Kelvin`, the `Iced Gat` conversion kit, the `Ice Staff` freezer crystal, Lab `Quick Revive`, and `Ms. Frozen`'s containment core). Regular weapons still use **Pack-a-Punch** at Motta Naluns.
+- **Why Frozen Divinium Doesn't Auto-Pack-a-Punch Everything:** Frozen Divinium acts as a specialized supercooled fuel/catalyst—it only reacts with cryo-engineered or 115-resonant hardware (`Subzero Kelvin`, the `Kryogat` conversion kit, the `Ice Staff` freezer crystal, Lab `Quick Revive`, and `Ms. Frozen`'s containment core). Regular weapons still use **Pack-a-Punch** at Motta Naluns.
 
 ### Design Philosophy: Casual-Friendly, Fair Challenge (No Guide Required!)
 - **Target Pacing:**
@@ -80,21 +80,20 @@ flowchart TD
 ## 3. Main Easter Egg Quest (5-Act Structure)
 
 ### Act 1 — Awakening, Minimal Power & The Motta Naluns Clue
-- **Spawn:** Wake up in **Hotel Belaval**. Fight through the lobby/exterior out toward **Scuol-Tarasp Station**, where the red **RhB train** sits dead on the tracks.
+- **Spawn:** Wake up in **Hotel Belaval**. The red **RhB train** sits lifeless on the rear tracks right outside Hotel Belaval / Gondola Valley Station. Fight through the hotel/courtyard toward **Scuol-Tarasp Station**.
 - **Classic Power Switch (Valley Power Room):** Flip the main **Power Switch** in the station's Power Room.
-  - **Minimal Power Restored:** Brings up emergency village lighting, valley Perks, and enough auxiliary power to operate the **Motta Naluns Gondola** (still nowhere near enough for the heavy RhB locomotive).
-  - **Visual Story Clue (The Grid Map Screen):** A large **Scuol Power Grid Map** lights up on the wall—showing the village & station stuck on *Minimal Power*, while **all main grid power has been rewired up to Motta Naluns**. This immediately signals to every player (zero guide needed!) to **take the gondola up the mountain**.
+  - **Minimal Power Restored & Train Pull-In:** Brings up emergency village lighting, valley Perks, and enough auxiliary power to operate the **Motta Naluns Gondola**. A brief power surge also rolls the red **RhB train** forward from the rear tracks into the **main Scuol-Tarasp platform**, where it sparks and stalls out (not enough grid power—and missing its Traction Core—for full departure).
+  - **Visual Story Clue (The Grid Map Screen):** A large **Scuol Power Grid Map** lights up (inspired by the real ski-map display board by the tracks)—showing the village & station stuck on *Minimal Power*, while **all main grid power has been rewired up to Motta Naluns**. This immediately signals to every player (zero guide needed!) to **take the gondola up the mountain**.
 
 ### Act 2 — The Ascent & Pack-a-Punch
-- **Traversal:** Board the gondola and ride up to the **Mountain Station**.
+- **Traversal:** Board the gondola and ride up to the **Mountain Station (`La Motta`)**.
   - *[TBD: Is the gondola ride a safe scenic transition, a mini-holdout inside the cabin, or both?]*
 - **Reward:** Reaching the Mountain Station unlocks **Pack-a-Punch**.
-- **Discovery:** Massive high-voltage cables run from the station straight down into a concealed **Underground Lab** carved into the mountainside.
+- **Discovery:** Massive high-voltage cables snake straight into the **industrial garage doors underneath the `La Motta` mountain restaurant**, leading down into the concealed **Underground Cryo-Lab** carved into the mountainside.
 
 ### Act 3 — The Underground Cryo-Lab ("Frozen Divinium")
-- **Lore Discovery:** Explore the facility to learn why all of Scuol's power was diverted here. Scientists were fusing **Liquid Divinium** with an experimental **organic cryogenic compound** to create **Frozen Divinium**.
-- **Wonder Weapon:** Locate, assemble, or unlock the **Cryo-Divinium Wonder Weapon** developed in the lab.
-  - *[TBD: Name, buildable parts vs. mini-quest, primary/secondary fire mechanics, PaP upgrade.]*
+- **Lore Discovery:** Explore the facility to learn why all of Scuol's power was diverted here. Scientists were fusing **Liquid Divinium** (sourced from the ruined Origins Robot in The Badlands) with an experimental **organic cryogenic compound** to create **Frozen Divinium**.
+- **Wonder Weapon:** Assemble and unlock the **`Subzero Kelvin`** at the Lab Workbench via the Frozen Divinium Syringe & Lab Server sequence.
 - **Access the Core:** Open the main cryo-containment chamber where the experiments went catastrophically wrong.
 
 ### Act 4 — The Boss Encounter (`Ms. Frozen` / Subject N-0RA)
@@ -126,7 +125,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 - **Concept:** A sleek Swiss lab **Cryo-Syringe / Extraction Vial** found in the Underground Lab / Badlands Mixing Chamber that can be **refilled with Frozen Divinium** at the **Badlands Mixing Chamber** *(near the ruined Origins Robot)* or piped cryo-vats in the Lab.
 - **Why It's Smart (Design + BO3 Scripting):** One shared, easy-to-script mechanic (`has_frozen_divinium`) ties together the **Main Quest**, **Wonder Weapon upgrades**, and **Side Easter Eggs** without HUD clutter or redundant scripting:
   - Fuel the **`Subzero Kelvin`** prototype core.
-  - Infuse the **`Blundergat` → `Iced Gat`** conversion kit.
+  - Infuse the **`Blundergat` → `Kryogat`** conversion kit.
   - **Refuel Quick Revive** in the Underground Lab after 3 purchases.
   - Power cryo-relays / side quests (and optional Staff/Bow shrines).
 
@@ -135,7 +134,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 | Slot | Weapon | Scope | Role | Quest / Acquisition |
 | :--- | :--- | :--- | :--- | :--- |
 | **#1 (Hero)** | **`Subzero Kelvin`** *(PaP: `Infused Subzero Kelvin`)* | **Core** | Precision single-shot piercing + ADS Divinium Siphon | Inject Frozen Divinium at Lab Workbench → activate Lab Servers in sequence → servers burn out, claim weapon |
-| **#2** | **`Blundergat` → `Iced Gat`** | **Core** | Heavy close-quarters cryo-shotgun *(Mob/Wanted homage)* | Pull `Blundergat` from Box → find **Cryo-Motor** + **Cooling Case** → infuse with **Frozen Divinium Syringe** |
+| **#2** | **`Blundergat` → `Kryogat`** | **Core** | Heavy close-quarters cryo-shotgun *(Mob/Wanted homage)* | Pull `Blundergat` from Box → find **Cryo-Motor** + **Cooling Case** → infuse with **Frozen Divinium Syringe** |
 | **#3** | **Ice Staff** *(Origins)* | **Stretch (Co-Op)** | Blizzard AoE & area denial | Freeze Divinium canister in Lab Freezer (few rounds) → scavenge 2 parts from a **ruined Origins Robot** at map edge → combine with Ice Crystal |
 | **#4** | **Wolf Bow** *(Der Eisendrache)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer | Find old bow near abandoned ski lift → dip in Frozen Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden cave |
 
@@ -156,12 +155,12 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
   3. Locate and activate the **Lab Servers in the correct sequence** to route surge power into the workbench.
   4. Once fully charged, the overloaded servers **spark and burn out**, unlocking the **`Subzero Kelvin`** for pickup!
 
-#### Companion Custom Upgrade: `Blundergat` → `Iced Gat`
-- **Concept:** Instead of the Acidgat or Magmagat, upgrading the Blundergat with **Frozen Divinium** converts it into the **`Iced Gat`** — firing supercooled Divinium icicle buckshot that flash-freezes clusters and leaves crackling cryogenic frost zones on impact.
+#### Companion Custom Upgrade: `Blundergat` → `Kryogat`
+- **Concept:** Instead of the Acidgat or Magmagat, upgrading the Blundergat with **Frozen Divinium** converts it into the **`Kryogat`** — firing supercooled Divinium icicle buckshot that flash-freezes clusters and leaves crackling cryogenic frost zones on impact.
 - **Quest:**
   1. Obtain the **Blundergat** from the Mystery Box.
   2. Find the **Cryo-Motor** and **Cooling Case** around Scuol / the Lab.
-  3. Refill your **Frozen Divinium Syringe** in the Underground Lab and inject it at the conversion bench to forge the **`Iced Gat`**.
+  3. Refill your **Frozen Divinium Syringe** in the Underground Lab and inject it at the conversion bench to forge the **`Kryogat`**.
 
 #### Co-Op Stretch Goal #3: `Ice Staff`
 - **Quest:**
@@ -217,11 +216,12 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 
 Drop photos into [`refs/`](refs/) as you scout Scuol—these will make Radiant blockouts and custom textures look 10× more authentic:
 
-- [ ] **Hotel Belaval (Spawn):** Front facade, lobby/entrance, balconies, courtyard/walkway toward the station, lighting at night.
-- [ ] **Scuol-Tarasp RhB Station:** Platform layout & canopy, red Rhätische Bahn train (front/side/doors/pantograph), yellow/blue Swiss station signs & clocks, tracks & tunnel entrance.
-- [ ] **Gondola Valley Station (Motta Naluns):** Entrance, boarding bay, cable towers, gondola cabin exterior & interior.
-- [ ] **Mountain Station & Overlook:** Top station building, panoramic view back down over Scuol (for the skybox / valley vista!), snowy cliffs/rocks (for the ruined Origins Robot + Wolf Cave spots).
-- [ ] **Old Ski Lift:** Weathered pylons/station details for the **Wolf Bow** starting spot.
+- [ ] **Hotel Belaval (Spawn) & Parking Lot:** Front facade, lobby/entrance, outdoor bar area, parking lot walkway connecting Hotel Belaval to the station, lighting at night.
+- [ ] **Main Scuol-Tarasp RhB Station:** Main station building, platform layout & canopy, yellow/blue Swiss station signs & clocks, tracks & tunnel entrance.
+- [x] **Gondola Valley Station (Motta Naluns):** Entrance, boarding bay, concrete canopy/escalator, Selecta machine, gondola exterior/interior (`refs/Village station/`).
+- [x] **Mountain Station (`La Motta`) & Overlook:** Top station building, timber-truss exterior, lower garage doors, gondola terminal (`refs/Mountain station/`).
+- [ ] **Behind `La Motta` → The Badlands:** Path/terrain behind the mountain restaurant leading out toward the **ruined Origins Robot** & Field Mixing Chamber *(plus clear-weather valley vista if weather clears)*.
+- [ ] **Old Ski Lift / Zauberteppich:** Pylons/station details for the **Wolf Bow** & **Stamin-Up** spots.
 - [ ] **Close-Up Textures:** Wood chalet planks, stone walls, Swiss warning/electrical signs, snowy pavement/tracks.
 
 ---
@@ -240,7 +240,7 @@ Build in **playable milestones** so you get a working map fast instead of burnin
   - Build the **`Subzero Kelvin`** (single-shot cryo + ADS Siphon).
   - Script **`Ms. Frozen`** (3-phase Siphon Boss → thank-you → power reroute + RhB train part) and the **RhB Train Escape** ending.
 - [ ] **v1.0 — "Full Zeroy Polish":**
-  - Add the **`Blundergat` → `Iced Gat`** upgrade quest *(plus optional **Ice Staff** & **Wolf Bow** co-op stretch goals via BO3 community prefabs)*.
+  - Add the **`Blundergat` → `Kryogat`** upgrade quest *(plus optional **Ice Staff** & **Wolf Bow** co-op stretch goals via BO3 community prefabs)*.
   - Custom 3D assets (red RhB locomotive/car, Motta Naluns gondola, Hotel Belaval signage, Cryo-Lab pods, *Cold, Cold Heart* nods).
   - Art pass: falling snow FX, -18°C alpine night lighting, *Damned 3*-inspired ambient audio, and playtesting.
 

@@ -16,7 +16,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 ### Wonder Weapon Quests (4-Player Co-Op)
 - [ ] **`Subzero Kelvin` *(Core)*** — Inject Frozen Divinium at the Lab Workbench → activate Lab Servers in sequence → servers burn out → claim weapon.
-- [ ] **`Blundergat` → `Iced Gat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Frozen Divinium Syringe at the conversion bench.
+- [ ] **`Blundergat` → `Kryogat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Frozen Divinium Syringe at the conversion bench.
 - [ ] **`Ice Staff` *(Stretch Goal)*** — Fill Cryo-Canister & freeze it in the Lab Freezer for a few rounds → scavenge 2 parts from the ruined Origins Robot in the Badlands → combine with Ice Crystal.
 - [ ] **`Wolf Bow` *(Stretch Goal)*** — Find old bow by abandoned ski lift → dip in Frozen Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden mountain cave.
 
@@ -31,10 +31,10 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 | Item | Category | Where Found / Obtained | Used For |
 | :--- | :--- | :--- | :--- |
-| **Frozen Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Iced Gat`, `Quick Revive` refuel, and cryo-quest steps |
+| **Frozen Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Kryogat`, `Quick Revive` refuel, and cryo-quest steps |
 | **RhB Traction Core / Train Part** | Main Quest | Gifted by **Ms. Frozen** after freeing her | Repairs the red RhB locomotive at Scuol-Tarasp Station |
-| **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Iced Gat` |
-| **Cooling Case** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Iced Gat` |
+| **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
+| **Cooling Case** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
 | **Cryo-Canister** | WW Quest | Underground Cryo-Lab | Filled with Frozen Divinium & placed in Lab Freezer to make the **Ice Crystal** |
 | **Ice Crystal** | WW Quest | Lab Cryo-Freezer *(after freezing a few rounds)* | Core crystal for assembling the **Ice Staff** |
 | **Origins Robot Staff Part #1** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
@@ -71,7 +71,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 | # | Weapon | Pack-a-Punch Name | Scope | Special Mechanic |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Sleek single-shot Swiss piercing cryo-pistol (infinite damage); normal `RMB` ADS automatically siphons Frozen Divinium from zombies/boss to refill ammo |
-| 2 | **`Blundergat` → `Iced Gat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Divinium; heavy cryo-buckshot + freezing floor frost zones |
+| 2 | **`Blundergat` → `Kryogat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Divinium; heavy cryo-buckshot + freezing floor frost zones |
 | 3 | **`Ice Staff`** | **`Ull's Arrow`** *(classic)* | **Stretch (Co-Op)** | Glacier blizzard AoE & area denial |
 | 4 | **`Wolf Bow`** | **`Kreeaho'ahm nal Ahmhogaroc`** *(classic)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer & knockback |
 
@@ -85,7 +85,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 - **1911** *(Classic sidearm — pairs great with Cryo-Buffed PHD if given explosive PaP, or classic BOCW **Pain**)*
 
 ### Confirmed Box Wonder Weapon
-- [x] **Blundergat** *(upgradable to **`Iced Gat`**)*
+- [x] **Blundergat** *(upgradable to **`Kryogat`**)*
 
 ### Mystery Box & Wallbuy Pool *(Black Ops Cold War — Curated Starter Roster, Easy to Tweak)*
 - **Assault Rifles:** XM4, AK-47, Krig 6, FARA 83, Groza, C58, QBZ-83
