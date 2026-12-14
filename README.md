@@ -28,6 +28,16 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 
 ---
 
+## Hero Wonder Weapon Preview — `Subzero Kelvin`
+
+<p align="center">
+  <img src="weapons/subzero-kelvin/subzero-kelvin-concept-final.jpg" alt="Subzero Kelvin — Final Concept Sheet" width="95%">
+</p>
+
+*Full engineering breakdown & 3D modeling checklist: [`weapons/subzero-kelvin/subzero_concept.md`](weapons/subzero-kelvin/subzero_concept.md)*
+
+---
+
 ## Project Files
 
 | File / Folder | Purpose |
@@ -103,4 +113,49 @@ If modeling mechanical weapons/props in **Fusion 360** instead of Blender:
 ## Status
 
 **Pre-Production / Planning** — Gathering real-life Scuol location references and finalizing the gameplay design before greyboxing in BO3 Radiant.
+
+---
+
+## Concept Art Prompt Archive
+
+<details>
+<summary><strong>Subzero Kelvin — Final Concept Art Prompt (Click to Expand)</strong></summary>
+
+```text
+Ultra-sharp AAA FPS weapon concept sheet ("Subzero Kelvin") on a dark neutral charcoal studio background, realistic PBR materials, NO text or watermarks.
+
+LAYOUT:
+- Top-center main view: Flat left-facing orthographic side-profile view (unobstructed, ready to trace directly in CAD / Fusion 360 / Blender).
+- Bottom-right inset (non-overlapping): 3/4 perspective hero view.
+- Bottom-left inset (non-overlapping): Detached ultra-slim rear Cryo-Divinium Cartridge ("Cryo-Card") magazine prop.
+
+SILHOUETTE & DESIGN LINEAGE:
+- Sleek, compact, non-bulky Swiss precision long-pistol silhouette inspired by the Ray Gun Mark II, stripped of all 1990s retro sci-fi clutter (NO front radar antennas/rings, NO tall lollipop sight, NO rear dial bars/rods, NO curved retro shark-fin arch, NO neon green).
+- Palette & Materials: Matte bead-blasted dark gunmetal titanium and brushed 316L cryo-steel chassis, bare metallic oxygen-free copper cryo-tubing and cooling accents, matte-black textured rubberized cryo-polymer pistol grip and bottom foregrip, frosted borosilicate glass chambers glowing icy-cyan with Frozen Divinium, subtle white hoarfrost on cold junctions, forged brushed hardened steel blades.
+
+KEY COMPONENTS:
+1. Caged Differentiated Twin Nozzles (Compact & Recessed):
+   - Two compact stacked industrial gunmetal nozzles tucked tightly inside a sleek open-frame machined gunmetal protective muzzle cage.
+   - TOP NOZZLE (Vacuum Siphon Intake): Slightly beveled circular intake with dark metallic diagonal/radial turbine stator vanes recessed inside and faint icy mist drawn inward.
+   - BOTTOM NOZZLE (Cryo-Orb Firing Barrel): Tighter focused CNC firing bore glowing intense icy-cyan inside.
+2. Dead-Center Angular "Pick-Knife":
+   - One sturdy, forged brushed-steel angular "pick-knife" bolted dead-center into a reinforced rectangular gunmetal mount block directly beneath the muzzle cage (aligned strictly on the vertical symmetry plane in both views).
+   - Straight horizontal rear section beneath the lower nozzle, kinking sharply upward at a crisp CNC angle to a piercing tip (NO soft curve).
+   - Inner/top edge (facing the lower nozzle): Completely smooth, ground-sharp beveled steel edge (zero teeth).
+   - Outer/bottom edge: Continuous bold rugged serrated ice-sawing teeth running along both the horizontal bottom and angled front-bottom edges up to the tip.
+3. Mid-Body Cryo Core, Side Peltiers & Foregrip:
+   - Upper recessed frosted borosilicate glass Frozen Divinium cylinder with gunmetal clamping bands and bare metallic copper cryo-pipes looping cleanly to the rear compressor.
+   - Dual angled mid-rear frosted icy-cyan Cryo-Card chamber windows framed in brushed titanium.
+   - Flush side Peltier thermoelectric cooler module with machined dark-gunmetal micro-cooling fins and bare copper busbar backing plates mounted on the flank right above a sculpted matte-black insulated lower foregrip cradle.
+   - Low-profile tactical micro-aperture sight with a subtle pale-cyan reticle on top behind the muzzle cage, plus a small glowing cyan status indicator LED behind the cage.
+4. Angular Chamfered Kelvin Thermal Dial (Zero Green!):
+   - Circular rear Kelvin dial housed in a crisp 45-degree faceted CNC-chamfered dark-gunmetal cowling (NO soft rounded arch).
+   - 6 smoked semi-transparent colored glass segments going left to right with ZERO green or teal: Deep Cobalt Blue (far left), Sapphire Blue, Cool Neutral White, Soft Yellow, Amber-Orange, Deep Red-Orange (far right).
+   - Lighting rule: Only the single far-left Deep Cobalt Blue segment pointed at by the metallic dial arrow is brightly backlit; the remaining 5 segments are unlit semi-transparent tinted glass.
+5. Ultra-Slim Rear Cryo-Card & Under-Grip Ice-Saw Pommel:
+   - Ultra-slim, flat, wafer-thin machined gunmetal & copper Cryo-Card with a thin recessed glowing icy-cyan Frozen Divinium window seated nearly flush in a compact rear slot behind the dial (and shown detached at an angle in the bottom-left inset).
+   - Under the heel of the matte-black pistol grip: a compact forged brushed-steel curved serrated ice-saw pommel claw.
+```
+
+</details>
 
