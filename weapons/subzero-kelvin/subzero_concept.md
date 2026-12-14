@@ -106,7 +106,7 @@ flowchart LR
 
 ## 5. 3D Modeling Checklist *(Blockbench / Blender → BO3 APE)*
 
-- [x] Lock final concept art (`weapons/subzero-kelvin-concept-final.jpg`)
+- [x] Lock final concept art (`weapons/subzero-kelvin/subzero-kelvin-concept-final.jpg`)
 - [ ] Block out main gunmetal chassis + grip + rear cartridge slot
 - [ ] Model compact recessed twin Mr. Freeze nozzles
 - [ ] Model left & right side **Peltier heat-sink modules** + bare copper cryo-pipes

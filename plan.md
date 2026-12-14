@@ -141,7 +141,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 *(Note: Intentionally skipping a Tomahawk / Skull-catching quest to avoid map bloat and keep the Swiss Cryo-Lab identity tight.)*
 
 #### Hero Wonder Weapon: `Subzero Kelvin`
-- **Name:** **`Subzero Kelvin`** *(PaP: **`Infused Subzero Kelvin`**)* — Full engineering spec & concept renders in [`weapons/subzero_concept.md`](weapons/subzero_concept.md).
+- **Name:** **`Subzero Kelvin`** *(PaP: **`Infused Subzero Kelvin`**)* — Full engineering spec & concept renders in [`weapons/subzero-kelvin/subzero_concept.md`](weapons/subzero-kelvin/subzero_concept.md).
   - *Lore touch:* 0 Kelvin is absolute zero—going **Subzero Kelvin** is physically impossible without **Frozen Divinium**, underlining how dangerously far the underground lab pushed the compound.
 - **Aesthetic & Silhouette:** Compact, non-bulky **dark-gunmetal & bare-copper Swiss cryo pistol** — refined **Ray Gun Mark II** proportions × **Winter's Howl** frosted Frozen Divinium chambers × **Arkham Origins Mr. Freeze** caged twin nozzles (Top = turbine vacuum intake, Bottom = cryo-orb barrel), **twin side Peltier coolers** (warm outside, subzero inside), **6-segment green-free thermal Kelvin dial**, **ultra-slim rear Cryo-Card**, **dead-center under-cage ice pick**, and **under-grip serrated ice-saw pommel**.
 - **Controls:**

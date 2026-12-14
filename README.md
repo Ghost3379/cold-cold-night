@@ -35,7 +35,7 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 | [`plan.md`](plan.md) | Full design bible, story progression, zone flow, boss fight, and production milestones *(contains full spoilers)* |
 | [`MAP-LAYOUT.md`](MAP-LAYOUT.md) | Visual map borders, Lower/Upper section zone breakdown, and perk layout sketches |
 | [`CONTENT-LIST.md`](CONTENT-LIST.md) | Master list of quests, pickup items, perks, Mystery Box weapons, and special Wonder Weapons |
-| [`weapons/`](weapons/) | Detailed weapon engineering specs and concept sheets (starting with [`subzero_concept.md`](weapons/subzero_concept.md)) |
+| [`weapons/`](weapons/) | Detailed weapon engineering specs, concept sheets, and modeling refs (starting with [`weapons/subzero-kelvin/`](weapons/subzero-kelvin/)) |
 | [`refs/`](refs/) | Aerial Google Earth maps, layout sketches, and real-life Scuol reference photography |
 
 ---
