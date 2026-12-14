@@ -65,6 +65,14 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 
 ---
 
+### 1.5 Optional CAD Workflow (Fusion 360 → Blender Bridge)
+If modeling mechanical weapons/props in **Fusion 360** instead of Blender:
+1. Model cleanly in **`mm`** at real-world ergonomic scale (~380–400 mm for a heavy pistol), keeping different materials and animated parts (`Cryo_Card`, `Dial_Needle`, `Dial_Seg_1..6`, etc.) as **separate Bodies/Components** for fast material assignment later.
+2. Export as **`.fbx`** or **`.obj`** with **Low–Medium mesh refinement** (target ~15k–30k triangles for BO3).
+3. Import into **Blender 4.2 LTS** as a lightweight bridge: convert scale to BO3 inches (`Ctrl+A → Rotation & Scale`), assign materials/colors & UV unwrap, parent to CoD rig tags, and export `.xmodel_bin` via `pv_blender_cod`.
+
+---
+
 ### 2. Exporting from Blender
 1. **Scale & Transforms:** BO3 uses **inches** (`1 Radiant unit = 1 inch ≈ 2.54 cm`). Apply scale and rotation (`Ctrl+A → Rotation & Scale`) before exporting.
 2. **UVs & Materials:** Ensure every mesh has a clean UV map and simple lowercase material names (e.g. `mtl_subzero_gunmetal`).

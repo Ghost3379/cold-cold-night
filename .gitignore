@@ -1,0 +1,10 @@
+# Blender automatic save backups
+*.blend1
+*.blend2
+*.blend@
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
