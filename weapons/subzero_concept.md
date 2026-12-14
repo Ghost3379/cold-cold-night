@@ -18,8 +18,8 @@ flowchart LR
     Card["Rear Cryo-Card / Cartridge<br/>Pressurized Cryo-Divinium + Power Cell"]
     Peltier["Twin Side Peltier Elements<br/>Cold Inside (< 0 K) / Warm Fins Outside"]
     Dial["Rear Circular Kelvin Dial<br/>Deep Blue (< 0 K) → Red-Orange (Warm Spike)"]
-    TopIntake["Top Nozzle (RMB ADS)<br/>Turbine Vacuum Siphon Intake"]
-    BottomEmitter["Bottom Nozzle (LMB Fire)<br/>Single-Shot Cryo-Accelerator Bore"]
+    TopIntake["Top Nozzle (Hold R)<br/>Turbine Vacuum Siphon Intake"]
+    BottomEmitter["Bottom Nozzle (LMB Fire)<br/>Single-Shot Cryo-Orb Accelerator"]
 
     TopIntake -.->|"Siphons Frozen Divinium"| Card
     Card --> Peltier
@@ -31,7 +31,7 @@ flowchart LR
 1. **Rear Cryo-Divinium Cartridge ("Card"):**
    - Inserted into the rear receiver (just like the Mk II's battery/magazine).
    - Contains **pressurized Frozen Divinium** *(Liquid Divinium / Element 115 already pre-stabilized in the lab's organic cryogenic compound—no separate bulky liquid-nitrogen tank required!)* plus a **high-density micro power cell** that drives the Peltier elements and siphon turbine.
-   - Because **ADS-Siphoning** refills the cartridge in the field, swapping the rear card only happens on a full reload from reserve.
+   - Because **`Hold R` Siphoning** refills the cartridge in the field, swapping the rear card only happens on a full reload (`Tap R`) from reserve.
 2. **Twin Side Peltier Elements (Thermoelectric Coolers):**
    - Mounted flush on **both the left and right flanks** of the central receiver behind **machined copper/gunmetal heat-sink fins**.
    - **Real Peltier Physics:** Pumps thermal energy **out** of the inner chamber and dumps it to the outside fins:
@@ -41,10 +41,12 @@ flowchart LR
    - Firing expels a burst of subzero Frozen Divinium, causing the internal temperature to **spike warmer briefly** before the twin Peltiers chill it back down.
    - **Color Ramp (Left → Right, NO Green):** `Deep Cobalt Blue` → `Sapphire Blue` → `Cool Neutral White` → `Soft Yellow` → `Amber-Orange` → `Deep Red-Orange`.
    - **Active-Segment Lighting:** All inactive segments appear as **unlit, semi-transparent colored glass**. **Only the single segment the pointer arrow currently points at lights up brightly**—so when you fire, the needle whips rapidly across the arc, lighting each segment one-by-one up to red-orange before sweeping back down into deep blue as the Peltiers cool the core.
-4. **Top Turbine Intake Nozzle (`RMB` — Aim + Auto-Siphon):**
-   - Sits directly beneath the low-profile micro-sight, feeding straight into the frosted upper cylinder. Styled as a **beveled precision vacuum intake with recessed radial turbine vanes**. When your sight tracks a zombie (or **Ms. Frozen's** core), it draws a cryo-siphon stream straight back into the chamber to **recharge the rear Cryo-Card**.
+4. **Top Turbine Intake Nozzle (`Hold R` — Vacuum Siphon, No Zoom):**
+   - Sits directly beneath the low-profile micro-sight, feeding straight into the frosted upper cylinder. Styled as a **beveled precision vacuum intake with recessed radial turbine vanes**. Whenever your Cryo-Card isn't full, **holding `R`** spins up the turbine at full hip-fire movement speed (no ADS zoom-in!) to draw Frozen Divinium from zombies straight back into your cartridge.
 5. **Bottom Cryo-Accelerator Nozzle (`LMB` — Precision Fire):**
-   - Tight, focused **cryogenic accelerator bore** aligned cleanly with the lower barrel/hand axis for minimal recoil—launching a razor-accurate, piercing single-shot cryo-bolt (zero self-splash, instant freeze & shatter, infinite damage scaling).
+   - Fires a single supercooled **icy orb/ball trailing a crisp bluish frost trail**—cold enough to **insta-kill on direct hit up through Round 25+** *(scaling even higher when Pack-a-Punched)* while **flash-freezing nearby zombies rapidly** (completely fixing the BO1 Winter's Howl's sluggishness).
+6. **Forward Ice-Pick Bayonet Stab (`Melee`):**
+   - Pressing Melee with the **`Subzero Kelvin`** equipped thrusts the weapon **straight forward** to stab with the dead-center under-cage alpine ice pick *(bonus synergy: shatters flash-frozen zombies cleanly!)*.
 
 ---
 
@@ -63,7 +65,7 @@ flowchart LR
 - **Differentiated Stacked Caged Nozzles:** Two compact, recessed industrial gunmetal nozzles stacked inside a machined open-frame protective cage:
   - **Top Nozzle (Intake):** Slightly flared vacuum **turbine intake** with recessed radial blades/vanes for **ADS Frozen Divinium Siphon** (feeding directly into the top frosted glass cylinder).
   - **Bottom Nozzle (Emitter):** Tighter, focused **cryo-accelerator firing bore** glowing intense icy-cyan inside.
-- **Single Centered Under-Cage Ice Pick:** One sturdy, centered, forged-steel serrated alpine ice-axe pick bolted solidly onto the bottom center rail of the muzzle cage (stronger and cleaner than twin dangling picks).
+- **Single Dead-Center Heavy-Duty Under-Cage Ice-Pick Bayonet:** One **thick, sturdy, forged brushed-steel serrated alpine bayonet blade bolted DEAD-CENTER directly into a reinforced gunmetal lug underneath the muzzle cage** (aligned straight with the twin nozzles—built rigid for the weapon's custom **forward stab melee animation**!).
 - **Under-Grip Serrated Ice-Saw Claw:** A **compact curved serrated forged-steel ice-saw / pommel claw** integrated into the bottom heel of the pistol grip *(Swiss mountaineering ice-axe aesthetic—works as a mini ice saw / brutal melee pommel)*.
 - **Visible Rear Slide-In Slim Cryo-Card:** Built cleanly into a narrow slot at the rear tail behind the Kelvin dial—an **ultra-slim, flat gunmetal & copper Cryo-Divinium wafer card** with a thin glowing cyan fluid window and flush pull-recess so the reload mechanism is sleek and readable without sticking out like a bulky brick.
 - **Angular Chamfered Rear Kelvin Dial:** Keeps the iconic round dial face, while replacing the curved top-left hood with a **crisp, faceted, angular CNC-chamfered gunmetal housing** (zero soft retro curves!). Features 6 unlit **semi-transparent tinted smoked glass segments** (`Deep Cobalt Blue → Sapphire Blue → Neutral White → Soft Yellow → Amber-Orange → Deep Red-Orange`, zero green), where **only the single segment under the pointer needle illuminates brightly**.
@@ -88,9 +90,12 @@ flowchart LR
 
 ## 4. Gameplay & Quest Summary
 
-- **Controls (Zero Mode-Switching):**
-  - **`LMB`:** Fast, crisp **single-shot semi-auto** piercing bolt (infinite damage scaling, instant freeze & shatter, zero self-splash, tight ammo pool).
-  - **`RMB`:** Full crisp ADS sight picture—automatically engages the **Frozen Divinium Siphon** when tracking a zombie or **Ms. Frozen's** exposed core to refill ammo.
+- **Controls:**
+  - **`LMB` (Fire):** Fires one supercooled **icy orb with a bluish frost trail**—insta-kills on direct hit up to **Round 25+** *(higher when PaP'd)* and **flash-freezes nearby zombies very fast** (zero self-splash).
+  - **`RMB` (Aim):** Clean, normal ADS sight picture (zero accidental siphon beam).
+  - **`Tap R`:** Normal reload (swaps out the slim rear Cryo-Card from reserve).
+  - **`Hold R` (Siphon):** Whenever the weapon isn't full, spins up the **Top-Nozzle Vacuum Intake** at full movement speed (no zoom-in) to siphon Frozen Divinium from zombies back into your Cryo-Card *(also works on **Ms. Frozen** during her boss encounter—details TBD)*.
+  - **`Melee`:** **Forward bayonet stab** with the heavy-duty dead-center under-cage alpine ice pick *(shatters flash-frozen zombies!)*.
 - **Pack-a-Punch (`Infused Subzero Kelvin`):** Faster siphon rate, larger cryo-card capacity, deeper penetration, wider Frozen Divinium shatter splash, and hotter-glowing copper Peltier fins / brighter cyan core.
 - **How to Obtain (Underground Cryo-Lab):**
   1. Locate the prototype on the **Lab Workbench**.

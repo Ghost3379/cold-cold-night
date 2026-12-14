@@ -98,7 +98,7 @@ flowchart TD
 
 ### Act 4 — The Boss Encounter (`Ms. Frozen` / Subject N-0RA)
 - **The Boss:** **`Ms. Frozen`** *(Lab Dossier: **Subject N-0RA — The Frozen Avogadro**)* — a haunting, floating, crystalline cryo-entity inspired by the **Avogadro** (*TranZit* / *Alpha Omega*) fused with an emotional *Arkham Origins: Cold, Cold Heart* (**Nora / Mr. Freeze**) homage.
-- **Core Twist — Do NOT Kill Her:** Regular bullets bounce off her crystalline armor. You break her cryo-shield across 3 phases (e.g., shattering cryo-pylons / using Wonder Weapons), stagger her mid-air, and **aim the `Subzero Kelvin` (`RMB`)** at her glowing core to **siphon the unstable Frozen Divinium out of her**.
+- **Core Twist — Do NOT Kill Her:** Regular bullets bounce off her crystalline armor. You break her cryo-shield across phases, stagger her mid-air, and **hold `R` with the `Subzero Kelvin`** to **siphon the unstable Frozen Divinium out of her** *(full boss mechanics to be finalized later)*.
 - **The Payoff — She Helps You Escape:** Once freed from the agonizing Frozen Divinium overload, she **actually thanks you**—she **reroutes the power back down to all of Scuol herself** and **gives you the missing RhB Train part** *(e.g., the locomotive's High-Voltage Traction Core / Master Control Key that the lab originally scavenged from the train to power her containment chamber)*.
 
 ### Act 5 — Power Restored & The RhB Train Escape
@@ -133,7 +133,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 
 | Slot | Weapon | Scope | Role | Quest / Acquisition |
 | :--- | :--- | :--- | :--- | :--- |
-| **#1 (Hero)** | **`Subzero Kelvin`** *(PaP: `Infused Subzero Kelvin`)* | **Core** | Precision single-shot piercing + ADS Divinium Siphon | Inject Frozen Divinium at Lab Workbench → activate Lab Servers in sequence → servers burn out, claim weapon |
+| **#1 (Hero)** | **`Subzero Kelvin`** *(PaP: `Infused Subzero Kelvin`)* | **Core** | Icy-orb cryo pistol (insta-kill Rd 25+ & fast splash freeze) + `Hold R` Divinium Siphon + forward ice-pick stab | Inject Frozen Divinium at Lab Workbench → activate Lab Servers in sequence → servers burn out, claim weapon |
 | **#2** | **`Blundergat` → `Kryogat`** | **Core** | Heavy close-quarters cryo-shotgun *(Mob/Wanted homage)* | Pull `Blundergat` from Box → find **Cryo-Motor** + **Cooling Case** → infuse with **Frozen Divinium Syringe** |
 | **#3** | **Ice Staff** *(Origins)* | **Stretch (Co-Op)** | Blizzard AoE & area denial | Freeze Divinium canister in Lab Freezer (few rounds) → scavenge 2 parts from a **ruined Origins Robot** at map edge → combine with Ice Crystal |
 | **#4** | **Wolf Bow** *(Der Eisendrache)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer | Find old bow near abandoned ski lift → dip in Frozen Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden cave |
@@ -141,14 +141,16 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 *(Note: Intentionally skipping a Tomahawk / Skull-catching quest to avoid map bloat and keep the Swiss Cryo-Lab identity tight.)*
 
 #### Hero Wonder Weapon: `Subzero Kelvin`
-- **Name:** **`Subzero Kelvin`** *(PaP: **`Infused Subzero Kelvin`**)*
+- **Name:** **`Subzero Kelvin`** *(PaP: **`Infused Subzero Kelvin`**)* — Full engineering spec & concept renders in [`weapons/subzero_concept.md`](weapons/subzero_concept.md).
   - *Lore touch:* 0 Kelvin is absolute zero—going **Subzero Kelvin** is physically impossible without **Frozen Divinium**, underlining how dangerously far the underground lab pushed the compound.
-- **Aesthetic & Silhouette:** Sleek, non-bulky **long-barrel Swiss precision pistol** — a refined hybrid between the **Ray Gun Mark II** (ergonomic long pistol frame, zero self-splash, clean precision sight) and the **Winter's Howl** (cryogenic frost visuals, glowing **Frozen Divinium** chamber tube, subtle Swiss pressure dial).
-- **Controls (Zero Mode-Switching):**
-  - **`LMB` (Fire):** Fast, responsive **single-shot semi-auto** ("Swiss precision") firing piercing supercooled Frozen Divinium bolts that **instantly freeze and shatter** zombies with **infinite damage scaling** (fixing the BO1 Winter's Howl's sluggishness and high-round falloff). Balanced by a tight ammo economy.
-  - **`RMB` (Aim + Auto-Siphon):** Full, crisp ADS sight picture—you can aim and shoot completely normally. While aiming directly at a zombie, the pistol automatically engages its **Frozen Divinium Siphon**, drawing a cryo-beam from the zombie into the weapon to **recharge ammo** (and chill/slow the target).
-- **Boss Integration:** Uses the exact same intuitive mechanic—aiming at **Ms. Frozen's** exposed core automatically siphons the **Frozen Divinium** out of her without needing extra keybinds.
-- **Pack-a-Punch (`Infused Subzero Kelvin`):** Faster siphon rate, larger chamber capacity, deeper piercing, and a wider Frozen Divinium shatter splash.
+- **Aesthetic & Silhouette:** Compact, non-bulky **dark-gunmetal & bare-copper Swiss cryo pistol** — refined **Ray Gun Mark II** proportions × **Winter's Howl** frosted Frozen Divinium chambers × **Arkham Origins Mr. Freeze** caged twin nozzles (Top = turbine vacuum intake, Bottom = cryo-orb barrel), **twin side Peltier coolers** (warm outside, subzero inside), **6-segment green-free thermal Kelvin dial**, **ultra-slim rear Cryo-Card**, **dead-center under-cage ice pick**, and **under-grip serrated ice-saw pommel**.
+- **Controls:**
+  - **`LMB` (Fire):** Fires one supercooled **icy orb with a bluish frost trail** — insta-kills on direct hit up to **Round 25+** *(scaling higher when PaP'd)* and **flash-freezes nearby zombies very fast** (zero self-splash).
+  - **`RMB` (Aim):** Clean, normal ADS sight picture (no accidental suction).
+  - **`Tap R` (Reload):** Swaps the ultra-slim rear **Cryo-Card** from reserve.
+  - **`Hold R` (Vacuum Siphon — No Zoom):** Spins up the Top-Nozzle turbine at full movement speed whenever your weapon isn't full to **siphon Frozen Divinium from zombies** back into your Cryo-Card *(also works on **Ms. Frozen** during the boss fight)*.
+  - **`Melee`:** **Forward bayonet stab** with the heavy-duty dead-center under-cage alpine ice pick *(shatters frozen zombies!)*.
+- **Pack-a-Punch (`Infused Subzero Kelvin`):** Stronger direct-hit scaling past Round 25+, faster `Hold R` siphon rate, larger Cryo-Card capacity, and wider splash freeze.
 - **Quest (Underground Lab):**
   1. Find the **Subzero Kelvin Prototype Workbench** inside the Underground Cryo-Lab.
   2. Fill the prototype chamber with **Frozen Divinium** using your **Cryo-Syringe**.
@@ -180,7 +182,7 @@ Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crosso
 - **Attacks & Behavior:** Glides/teleports across the Cryo-Containment Chamber, fires slowing frost-divinium bolts, spawns icy floor hazards and cryo-zombies.
 - **3-Phase Siphon Loop:**
   1. Shatter her cryo-barrier (destroying floating cryo-pylons / using Wonder Weapons) to stagger her mid-air.
-  2. Aim the **`Subzero Kelvin` (`RMB`)** directly at her exposed core to siphon 1/3 of the Frozen Divinium out while teammates fend off rushing zombies.
+  2. Hold **`R`** with the **`Subzero Kelvin`** aimed toward her exposed core to siphon 1/3 of the Frozen Divinium out while teammates fend off rushing zombies *(exact fight details TBD)*.
   3. Repeat across 3 escalating phases.
 - **Resolution (Non-Lethal):** Freed from the Divinium torment, **Ms. Frozen thanks the crew**, **reroutes the grid power back down to the entire village of Scuol**, and **gifts you the crucial RhB train part** needed to get the locomotive running.
 

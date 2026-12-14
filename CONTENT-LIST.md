@@ -70,7 +70,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 | # | Weapon | Pack-a-Punch Name | Scope | Special Mechanic |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Sleek single-shot Swiss piercing cryo-pistol (infinite damage); normal `RMB` ADS automatically siphons Frozen Divinium from zombies/boss to refill ammo |
+| 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Fires an icy orb w/ bluish trail (insta-kill through Rd 25+ & fast splash freeze); `Hold R` siphons Frozen Divinium from zombies (and Ms. Frozen) without zooming; `Melee` forward ice-pick bayonet stab |
 | 2 | **`Blundergat` → `Kryogat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Divinium; heavy cryo-buckshot + freezing floor frost zones |
 | 3 | **`Ice Staff`** | **`Ull's Arrow`** *(classic)* | **Stretch (Co-Op)** | Glacier blizzard AoE & area denial |
 | 4 | **`Wolf Bow`** | **`Kreeaho'ahm nal Ahmhogaroc`** *(classic)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer & knockback |
