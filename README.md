@@ -116,6 +116,21 @@ If modeling mechanical weapons/props in **Fusion 360** instead of Blender:
 
 ---
 
+## AI Disclosure
+
+In the interest of full transparency:
+- **Antigravity AI** was used as a creative partner for brainstorming, structuring documentation, and fleshing out gameplay ideas and pipelines.
+- **Nano Banana** was used strictly to generate **visual concept art** and iterate on visual experiments (based on original hand-drawn sketches and real-life Scuol reference photos).
+- **All actual creation is handmade:** every final 3D model (Fusion 360 / Blender), map layout, Radiant level build, and playable mod asset is crafted by hand—concept renders are used purely as design references, not shipped as final in-game assets.
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [`LICENSE`](LICENSE) file for full details.
+
+---
+
 ## Concept Art Prompt Archive
 
 <details>
