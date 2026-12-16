@@ -46,7 +46,7 @@
   - **Scarlett:** *"Hm... no power here either. Let's see if we find a backup source or something."*
 - **Minimal Power & The `3122 Piz Tambo` Fake-Out (`*gameplay*`):** The player locates and activates the **Backup Power Source**, restoring **Minimal Power** to the valley.
   - The red RhB train (**`3122 Piz Tambo`**) powers up from the rear tracks and **drives forward into the main station stop**.
-  - **Richtofen** *(already celebrating)*: ***"OH YES! At least one snowy Kaff not having to do an hour-long stay—!"***
+  - **Richtofen** *(already celebrating — cheeky callback to being stuck in the Alps on **Der Eisendrache**!)*: ***"OH YES! At least one snowy Kaff not having to do an hour-long stay—!"***
   - *ZZZT-CRACK!* The train violently **sparks and malfunctions**—a **short circuit in the energy distribution system** stalls it dead at the platform *(while the **Scuol Power Grid Map** lights up showing minimal power in the valley and full power rerouted up the mountain)*.
   - **Jessica** *(deadpan)*: ***"...Actually, fits more to the DB, don't you think?"***
 - **Spotting Motta Naluns:**
@@ -89,13 +89,24 @@
 
 ---
 
-## Chapter 4 — `Ms. Frozen` *(Subject N-0RA)*
+## Chapter 4 — `Ms. Frozen` *(Nora / Subject N-0RA)*
 
-- *[TBD — Encountering Ms. Frozen, cracking her back cryo-tank, siphoning Frozen Divinium into the lab Containment Tanks, freeing her, and her helping the crew with power & the RhB train part]*
+- *[TBD — Encountering Ms. Frozen in the Cryo-Containment Chamber]*
+- **Boss Loop (`*gameplay*`):** Crack the **Frozen Divinium Cryo-Canister on her back** → **`Hold R`** with the **`Subzero Kelvin`** to siphon the leaking Frozen Divinium → **shoot (`LMB`) into the Lab Containment Tanks** *(emptying the entire loaded weapon into the tank)* until all tanks are filled.
+- **Resolution:** Freed from the Divinium overload, **Nora** thanks the crew, **reroutes the power back down to Scuol**, gives them the **missing RhB train part**, and **comes back down the mountain WITH the crew** so nobody gets left behind!
 
 ---
 
-## Chapter 5 — The Last Train Out of Scuol *(Act 5 Finale)*
+## Chapter 5 — Back to Scuol & `3122 Piz Tambo` Electrical Repairs
 
-- *[TBD — Descending back to the newly lit village, repairing `3122 Piz Tambo`, final boarding defense, and escaping Scuol]*
+- The crew and **Nora** descend back to the newly lit **Scuol-Tarasp Station**.
+- **Nora** heads into the **Station Control Room** to bring the rail & dispatch systems online while the crew installs her train part and works through **electrical riddles inside/on `3122 Piz Tambo`** (`*gameplay*`).
+
+---
+
+## Chapter 6 — Loudspeaker Holdout & The Escape Together *(Finale)*
+
+- **The Final Twist:** Just when the team thinks the repairs are done, **Nora clicks in over the Scuol-Tarasp station loudspeaker**: *"Yeah... we've got some trouble with the train systems—give me a few minutes!"*
+- **Final Horde Defense (`*gameplay*`):** Survive a massive final zombie horde swarming the snowy platform while **Nora** clears the final locks from the Station Control Room.
+- **The Escape Together:** As the train powers up and the doors hiss open, **Nora** sprints out of the Control Room and **boards `3122 Piz Tambo` alongside Price, Richtofen, Jessica, and Scarlett**—all five escaping Scuol through the alpine tunnel!
 

@@ -97,16 +97,15 @@ flowchart TD
 - **Wonder Weapon:** Assemble and unlock the **`Subzero Kelvin`** at the Lab Workbench via the Frozen Divinium Syringe & Lab Server sequence.
 - **Access the Core:** Open the main cryo-containment chamber where the experiments went catastrophically wrong.
 
-### Act 4 — The Boss Encounter (`Ms. Frozen` / Subject N-0RA)
+### Act 4 — The Boss Encounter (`Ms. Frozen` / Nora — Subject N-0RA)
 - **The Boss:** **`Ms. Frozen`** *(Lab Dossier: **Subject N-0RA — The Frozen Avogadro**)* — a haunting, floating, crystalline cryo-entity inspired by the **Avogadro** (*TranZit* / *Alpha Omega*) fused with an emotional *Arkham Origins: Cold, Cold Heart* (**Nora / Mr. Freeze**) homage.
-- **Core Twist — Do NOT Kill Her:** Regular bullets bounce off her crystalline armor. You break her cryo-shield across phases, stagger her mid-air, and **hold `R` with the `Subzero Kelvin`** to **siphon the unstable Frozen Divinium out of her** *(full boss mechanics to be finalized later)*.
-- **The Payoff — She Helps You Escape:** Once freed from the agonizing Frozen Divinium overload, she **actually thanks you**—she **reroutes the power back down to all of Scuol herself** and **gives you the missing RhB Train part** *(e.g., the locomotive's High-Voltage Traction Core / Master Control Key that the lab originally scavenged from the train to power her containment chamber)*.
+- **Core Twist — Do NOT Kill Her:** Shoot and **crack the Frozen Divinium Cryo-Canister on her back** to stagger/expose her → **`Hold R`** with the **`Subzero Kelvin`** to siphon the leaking Frozen Divinium → **shoot (`LMB`) into the Lab Containment Tanks** *(emptying the weapon's entire loaded charge in one surge)* until the tanks are filled.
+- **The Payoff — Nora Joins the Escape:** Freed from the agonizing Frozen Divinium overload, **Nora thanks the crew**, **reroutes the power back down to all of Scuol**, **gives them the missing RhB Train part**, and **comes back down the mountain WITH the crew**.
 
-### Act 5 — Power Restored & The RhB Train Escape
-- **Power Returns to Scuol:** Watch the valley lights and station catenary spark back to life from the mountain as Ms. Frozen reverses the grid drain.
-- **Return to the Valley:** Ride the gondola (or take an emergency mountain shortcut/tunnel) back down to **Scuol-Tarasp Station**.
-- **Fix the Train & Escape:** Install the train part Ms. Frozen gave you (plus any final station prep), survive the final boarding holdout on the platform as hordes swarm in, board the red **Rhätische Bahn** train, and escape through the alpine tunnel!
-  - *[TBD: Exact train repair steps — e.g. install Ms. Frozen's Traction Core, raise/unfreeze pantograph, flip departure track switch, 60–90s final platform defense.]*
+### Act 5 & Finale — Electrical Train Riddles, Loudspeaker Holdout & Escape Together
+- **Power Returns to Scuol:** The crew and **Nora** return to the newly lit **Scuol-Tarasp Station**. **Nora** enters the **Station Control Room** while the crew installs her train part and solves **electrical riddles inside/on `3122 Piz Tambo`**.
+- **Loudspeaker Twist & Final Horde:** Just as the crew thinks they're done, **Nora clicks in over the station loudspeaker** (*"We've got some trouble with the train systems—give me a few minutes!"*), kicking off an intense **final horde defense** on the snowy platform.
+- **Escape Together:** Once Nora clears the systems, she sprints out of the Control Room and **boards `3122 Piz Tambo` right alongside Price, Richtofen, Jessica, and Scarlett**—all five escaping Scuol through the alpine tunnel!
 
 ---
 
