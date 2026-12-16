@@ -31,6 +31,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 | Item | Category | Where Found / Obtained | Used For |
 | :--- | :--- | :--- | :--- |
+| **Service Keycard** | Main Quest | Dead service technician inside a parked **PistenBully** *(garage under `La Motta`)* | Unlocks the **`SERVICE ONLY`** door into the Underground Cryo-Lab |
 | **Frozen Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Kryogat`, `Quick Revive` refuel, and cryo-quest steps |
 | **RhB Traction Core / Train Part** | Main Quest | Gifted by **Ms. Frozen** after freeing her | Repairs the red RhB locomotive at Scuol-Tarasp Station |
 | **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |

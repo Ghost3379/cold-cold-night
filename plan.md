@@ -7,9 +7,10 @@
 
 ```text
 SCUOL-TARASP, SWITZERLAND
-HOTEL BELAVAL — 02:14 AM
--18°C
+HOTEL BELAVAL — 29.12.2018, 21:35
+-9°C
 ```
+*(Easter eggs: `29.12.` = creator's birthday; `21:35` [9:35 PM] = **Group 935**; `-9°C` = **Division 9**!)*
 
 ---
 
@@ -86,10 +87,10 @@ flowchart TD
   - **Visual Story Clue (The Grid Map Screen):** A large **Scuol Power Grid Map** lights up (inspired by the real ski-map display board by the tracks)—showing the village & station stuck on *Minimal Power*, while **all main grid power has been rewired up to Motta Naluns**. This immediately signals to every player (zero guide needed!) to **take the gondola up the mountain**.
 
 ### Act 2 — The Ascent & Pack-a-Punch
-- **Traversal:** Board the gondola and ride up to the **Mountain Station (`La Motta`)**.
-  - *[TBD: Is the gondola ride a safe scenic transition, a mini-holdout inside the cabin, or both?]*
+- **Gondola Unlock (3-Monitor Pictogram Puzzle):** Inside the Gondola Control Room, set **3 numbered monitors (`1`, `2`, `3`)** to match the **randomized pictograms** displayed on 3 numbered reference monitors around the Lower Section → Gondola doors open.
+- **Traversal:** Step inside the gondola and press **`F`** to close the doors—the cabin glides upward out of the valley station, smoothly fades to black, and fades back in still moving as it docks inside **`La Motta` (Motta Naluns Mountain Station)** and opens its doors.
 - **Reward:** Reaching the Mountain Station unlocks **Pack-a-Punch**.
-- **Discovery:** Massive high-voltage cables snake straight into the **industrial garage doors underneath the `La Motta` mountain restaurant**, leading down into the concealed **Underground Cryo-Lab** carved into the mountainside.
+- **Discovery (PistenBully Garage → Hidden Workshop Breach):** Massive high-voltage cables snake into the **PistenBully *(Pistenraupen)* snowcat garage underneath `La Motta`**, ending at a locked **`SERVICE ONLY`** steel door. Grab the **Service Keycard** off a dead service technician inside one of the parked PistenBullies to enter what looks like a normal maintenance workshop—where the cables disappear straight behind a loose metal locker/cracked wall. **Blow it open with a grenade** to uncover the hidden stairway descending into the **Underground Cryo-Lab**.
 
 ### Act 3 — The Underground Cryo-Lab ("Frozen Divinium")
 - **Lore Discovery:** Explore the facility to learn why all of Scuol's power was diverted here. Scientists were fusing **Liquid Divinium** (sourced from the ruined Origins Robot in The Badlands) with an experimental **organic cryogenic compound** to create **Frozen Divinium**.
@@ -109,13 +110,13 @@ flowchart TD
 
 ---
 
-## 4. Playable Characters (Mixed Crossover Crew)
+## 4. Playable Characters (4-Crew Crossover — 2M / 2F)
 
-Four unlikely guests waking up at **Hotel Belaval** *(inspired by Zeroy's crossover crew style)*:
-1. **Nero Blackstone** *(Shadows of Evil)* — Flamboyant magician staying at the alpine hotel.
-2. **Edward Richtofen** *(Primis)* — German-speaking scientist drawn to the massive Divinium energy signature in Scuol.
-3. **Nikolai Belinski** *(Primis)* — Battle-hardened survivor who just wants a drink and a working train out of the freezing Alps.
-4. **Scarlett Rhodes** *(Chaos)* — Relentless explorer investigating rumors of an underground facility in the Engadin mountains.
+Four complete strangers from four different crews who happen to be in **Hotel Belaval's** restaurant on **29.12.2018**—**Jessica Rose** singing an ambient evening solo on stage while the other three eat dinner—when the **`21:35` blackout** hits:
+1. **Captain John Price** *(Modern Warfare)* — Battle-worn SAS veteran just trying to enjoy one quiet winter vacation in Switzerland.
+2. **Edward Richtofen** *(Primis)* — Eccentric German doctor quietly investigating a rogue Group 935 / Division 9 signature in Scuol.
+3. **Jessica Rose** *(Shadows of Evil)* — Cabaret performer hired to sing a solo evening lounge set at Hotel Belaval.
+4. **Scarlett Rhodes** *(Chaos)* — Tough-as-nails investigator tracking rumors of something hidden beneath the Engadin peaks.
 
 ---
 
@@ -244,5 +245,5 @@ Build in **playable milestones** so you get a working map fast instead of burnin
 - [ ] **v1.0 — "Full Zeroy Polish":**
   - Add the **`Blundergat` → `Kryogat`** upgrade quest *(plus optional **Ice Staff** & **Wolf Bow** co-op stretch goals via BO3 community prefabs)*.
   - Custom 3D assets (red RhB locomotive/car, Motta Naluns gondola, Hotel Belaval signage, Cryo-Lab pods, *Cold, Cold Heart* nods).
-  - Art pass: falling snow FX, -18°C alpine night lighting, *Damned 3*-inspired ambient audio, and playtesting.
+  - Art pass: falling snow FX, `-9°C` alpine night lighting, *Damned 3*-inspired ambient audio, and playtesting.
 

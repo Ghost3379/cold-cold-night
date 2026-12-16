@@ -4,8 +4,8 @@
 
 ```text
 SCUOL-TARASP, SWITZERLAND
-HOTEL BELAVAL — 02:14 AM
--18°C
+HOTEL BELAVAL — 29.12.2018, 21:35
+-9°C
 ```
 
 ---
@@ -42,7 +42,8 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 
 | File / Folder | Purpose |
 | :--- | :--- |
-| [`plan.md`](plan.md) | Full design bible, story progression, zone flow, boss fight, and production milestones *(contains full spoilers)* |
+| [`plan.md`](plan.md) | Full design bible, gameplay systems, boss fight, and production milestones *(contains full spoilers)* |
+| [`STORY.md`](STORY.md) | Character backstories and chapter-by-chapter narrative flow driving the Easter Egg progression |
 | [`MAP-LAYOUT.md`](MAP-LAYOUT.md) | Visual map borders, Lower/Upper section zone breakdown, and perk layout sketches |
 | [`CONTENT-LIST.md`](CONTENT-LIST.md) | Master list of quests, pickup items, perks, Mystery Box weapons, and special Wonder Weapons |
 | [`weapons/`](weapons/) | Detailed weapon engineering specs, concept sheets, and modeling refs (starting with [`weapons/subzero-kelvin/`](weapons/subzero-kelvin/)) |

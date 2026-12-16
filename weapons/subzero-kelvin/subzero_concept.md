@@ -36,7 +36,7 @@ flowchart LR
    - Mounted flush on **both the left and right flanks** of the central receiver behind **machined copper/gunmetal heat-sink fins**.
    - **Real Peltier Physics:** Pumps thermal energy **out** of the inner chamber and dumps it to the outside fins:
      - **Inside:** Drives the frosted Borosilicate glass core down past **`0 K`** *(Subzero Kelvin)* to keep the Frozen Divinium supercritical.
-     - **Outside:** Keeps the outer chassis **warm to the touch**—preventing frostbite on the user's hands and stopping ice from jamming the trigger/sights in Scuol's `-18°C` blizzard *(visual detail: drifting snowflakes subtly steam/sizzle off the warm side fins!)*.
+     - **Outside:** Keeps the outer chassis **warm to the touch**—preventing frostbite on the user's hands and stopping ice from jamming the trigger/sights in Scuol's `-9°C` blizzard *(visual detail: drifting snowflakes subtly steam/sizzle off the warm side fins!)*.
 3. **Dynamic Thermal Kelvin Dial (Diegetic Temperature Gauge):**
    - Firing expels a burst of subzero Frozen Divinium, causing the internal temperature to **spike warmer briefly** before the twin Peltiers chill it back down.
    - **Color Ramp (Left → Right, NO Green):** `Deep Cobalt Blue` → `Sapphire Blue` → `Cool Neutral White` → `Soft Yellow` → `Amber-Orange` → `Deep Red-Orange`.
