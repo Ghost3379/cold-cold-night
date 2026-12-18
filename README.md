@@ -44,7 +44,7 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 | :--- | :--- |
 | [`PLAN.md`](PLAN.md) | Full design bible, gameplay systems, boss fight, and production milestones *(contains full spoilers)* |
 | [`STORY.md`](STORY.md) | Character backstories and chapter-by-chapter narrative flow driving the Easter Egg progression |
-| [`map/MAP-LAYOUT.md`](map/MAP-LAYOUT.md) | Visual map borders, Lower/Upper section zone breakdown, and perk layout sketches *(plus raw `.concepts` sketch in [`map/`](map/))* |
+| [`map/`](map/) | Map borders & perk layouts ([`MAP-LAYOUT.md`](map/MAP-LAYOUT.md)), Underground Cryo-Lab room plan ([`cryolab.md`](map/cryolab.md)), and raw `.concepts` sketch |
 | [`CONTENT-LIST.md`](CONTENT-LIST.md) | Master list of quests, pickup items, perks, Mystery Box weapons, and special Wonder Weapons |
 | [`custom-stuff/`](custom-stuff/) | Custom Wonder Weapons, boss character & prop concepts, specs, and modeling refs ([`subzero-kelvin/`](custom-stuff/subzero-kelvin/), [`kryogat/`](custom-stuff/kryogat/), [`kryo-divinium-syringe/`](custom-stuff/kryo-divinium-syringe/), [`ice-staff/`](custom-stuff/ice-staff/), [`alpine-spirit-bow/`](custom-stuff/alpine-spirit-bow/), [`ms-frozen/`](custom-stuff/ms-frozen/)) |
 | [`refs/`](refs/) | Aerial Google Earth maps, layout sketches, and real-life Scuol reference photography |

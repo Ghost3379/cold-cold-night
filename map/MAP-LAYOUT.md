@@ -38,7 +38,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 
 ### Key Areas & Flow
 - **Gondola Arrival & `La Motta` Mountain Station:** Center hub—arriving unlocks **Pack-a-Punch**, with the timber-truss mountain restaurant upstairs.
-- **Underground Cryo-Lab *(under `La Motta`)*:** Entered via the **industrial garage doors underneath the mountain restaurant**, guided by heavy high-voltage cables. Houses the `Subzero Kelvin` workbench & Lab Servers, `Kryogat` conversion bench, Cryo-Freezer, lore collapsed mineshaft, and **Ms. Frozen's** Cryo-Containment Chamber.
+- **Underground Cryo-Lab *(under `La Motta`)*:** Entered via the **PistenBully garage** underneath the mountain restaurant (`SERVICE ONLY` keycard → grenade-breached workshop stairway), featuring **Moon-style automatic sliding doors** connecting dedicated purpose-built rooms. Full room breakdown in **[`cryolab.md`](cryolab.md)**.
 - **The Badlands *(Bottom-Left Wing)*:** Deep-snow ridge behind `La Motta` *(requires PHD against freeze damage)* containing the **ruined Origins Giant Robot** (Ice Staff parts) and the **Field Mixing Chamber** (Element 115 + cryo synthesis / Syringe refill).
 - **Zauberteppich & Ski Lift *(Right Wing)*:** Sloped snow area by the magic carpets / abandoned ski lift—leads toward the **`Alpine Spirit Bow`** quest and hidden mountain cave.
 
@@ -50,7 +50,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 | :--- | :--- |
 | **Juggernog** | Inside `La Motta` Mountain Restaurant |
 | **Stamin-Up** | Zauberteppich *(right wing)* |
-| **Quick Revive** *(Refuelable)* | Underground Cryo-Lab |
+| **Quick Revive** *(Refuelable)* | Underground Cryo-Lab — Syringe & Kryo-Gel Room |
 | **Vulture Aid** *(Cryo-Rework)* | Main Underground Cryo-Lab |
 | **Mule Kick** *(QoL + Stashes)* | Badlands Field Mixing Chamber |
 

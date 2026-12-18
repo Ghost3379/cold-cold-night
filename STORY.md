@@ -85,7 +85,8 @@
   - Swiping the Service Keycard at the **`SERVICE ONLY`** door reveals what at first looks like an ordinary **ski-resort maintenance workshop** (spare snowcat tracks, tools, metal lockers).
   - *Visual Clue (No Guide Needed):* The heavy high-voltage power cables run straight across the workshop floor and **disappear directly behind a cracked wall / loose metal locker** (with subtle cold draft / sparks leaking out).
   - **Grenade Breach:** Throwing a **grenade / explosive** near the wall blows the locker and false partition away, uncovering a **secret concrete stairway leading straight down into the Underground Cryo-Lab**!
-- *[TBD — Descending into the Underground Cryo-Lab, discovering the Frozen Kryo-Divinium research, the Badlands Mixing Chamber / Origins Robot, and building the `Subzero Kelvin`]*
+- **Exploring the Underground Cryo-Lab (`*gameplay*`):** Pressurized **Moon-style sliding doors** open into purpose-built rooms *(see [`map/cryolab.md`](map/cryolab.md))*: grab the **`Kryo-Divinium Syringe`** from the Syringe & Kryo-Gel Room *(also home to Refuelable Quick Revive)*, build the **`Subzero Kelvin`** in the Weapon R&D Room, and optionally craft **`Kryogat`** / **`Ice Staff`** in the Staff & Kryogat Bay.
+- **Unlocking the Cryo-Containment Boss Door (`*gameplay*`):** Flanking the sealed Moon door to Room 4 sit **2 Cryo-Lock Canisters** *(Zetsubou-style dual canister unlock)*. For each canister: **`Hold R`** with the **`Subzero Kelvin`** to siphon Frozen Kryo-Divinium → **shoot (`LMB`) the canister** → **immediately inject your `Kryo-Divinium Syringe`** into the canister port. Completing both canisters opens the heavy Moon airlock into the Cryo-Containment Chamber *(naturally teaching the player the siphon-and-shoot-canister loop right before Ms. Frozen!)*.
 
 ---
 

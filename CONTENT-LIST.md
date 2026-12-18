@@ -46,7 +46,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 ## 3. Perks (10 Total — Unlimited Perk Limit)
 
-> **Perk Limit:** **NONE** — Buy all 10 freely. *(Deadshot Daiquiri intentionally excluded.)*
+> **Perk Limit:** **NONE** — Buy all 10 freely.
 
 | # | Perk | Map-Specific Tweaks / Notes | Location |
 | :-: | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 | 5 | **Widow's Wine** | Defensive web-grenade stun & blast on hit | **Lower:** Inside Hotel Belaval Restaurant |
 | 6 | **Electric Cherry** | Electric reload shockwave *(power-grid theme)* | **Lower:** Valley Power Room *(near RhB)* |
 | 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Kryo-Divinium pits & Badlands deep snow) | **Lower:** Before entering Gondola |
-| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Kryo-Divinium after 3 buys | **Upper:** Underground Cryo-Lab |
+| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Kryo-Divinium after 3 buys | **Upper:** Underground Cryo-Lab *(Syringe & Kryo-Gel Room)* |
 | 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Kryo-Divinium**; cold Divinium mist chills you so zombies can't sense your heat | **Upper:** Main Underground Cryo-Lab |
 | 10 | **Mule Kick** | **QoL Rework:** Icon **glows** when 3rd gun is equipped; **Weapon Stashes** let you reorder or share guns with teammates; **kept on revive** | **Upper:** Badlands Mixing Chamber |
 
@@ -78,10 +78,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 ## 5. Weapon Sandbox & Mystery Box ("Chest") Weapons — **27 Items Total**
 
-> **Weapon Pack Direction:** **Curated "Greatest Hits" Mix (27 Box Weapons)** — Mixing **TheSkyeLord's BOCW & BO2 Weapon Packs** *(pre-built with PaP upgrades!)* with hand-picked stock BO3 fan favorites to stay safely under BO3 engine limits and keep Box spins exciting.
-> - **Certified GOATs Included:** **Dingo** *(BO3 stock — PaP: `Dire Wolf`)* + **LSAT** *(BO2 Pack — PaP: `FSIRT`)*.
-> - **Officially Excluded / Banned:** **Ray Gun Mk II**, **Ray Gun Mk III**, **Wunderwaffe DG-2** *(so `Subzero Kelvin` owns the sleek cryo-pistol spotlight!)*, **BRM**, **48 Dredge**, **Ballistic Knife**, and generic futuristic 2065 BO3 filler.
-> - **Note:** Only the base **Blundergat** is in the Box—the **`Kryogat`** must always be crafted at the Lab Conversion Bench.
+> **Weapon Pack Direction:** **Curated Mix (27 Box Weapons)** — Mixing **TheSkyeLord's BOCW & BO2 Weapon Packs** *(pre-built with PaP upgrades)* with selected stock BO3 weapons. Only the base **Blundergat** is in the Box; the **`Kryogat`** is always crafted at the Lab Conversion Bench.
 
 ### Starting Weapon
 - **1911** *(Classic sidearm — pairs great with Cryo-Buffed PHD!)*
