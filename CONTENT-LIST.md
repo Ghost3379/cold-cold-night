@@ -76,24 +76,50 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 ---
 
-## 5. Weapon Sandbox & Mystery Box ("Chest") Weapons
+## 5. Weapon Sandbox & Mystery Box ("Chest") Weapons — **27 Items Total**
 
-> **Weapon Pack Direction:** **Black Ops Cold War (BOCW)** *(No futuristic 2065 BO3 guns — fits the 1980s/European Swiss alpine + secret underground cryo-lab aesthetic! Easy to drop in via TheSkyeLord's BOCW Weapon Pack for BO3 Mod Tools.)*
+> **Weapon Pack Direction:** **Curated "Greatest Hits" Mix (27 Box Weapons)** — Mixing **TheSkyeLord's BOCW & BO2 Weapon Packs** *(pre-built with PaP upgrades!)* with hand-picked stock BO3 fan favorites to stay safely under BO3 engine limits and keep Box spins exciting.
+> - **Certified GOATs Included:** **Dingo** *(BO3 stock — PaP: `Dire Wolf`)* + **LSAT** *(BO2 Pack — PaP: `FSIRT`)*.
+> - **Officially Excluded / Banned:** **Ray Gun Mk II**, **Ray Gun Mk III**, **Wunderwaffe DG-2** *(so `Subzero Kelvin` owns the sleek cryo-pistol spotlight!)*, **BRM**, **48 Dredge**, **Ballistic Knife**, and generic futuristic 2065 BO3 filler.
+> - **Note:** Only the base **Blundergat** is in the Box—the **`Kryogat`** must always be crafted at the Lab Conversion Bench.
 
 ### Starting Weapon
-- **1911** *(Classic sidearm — pairs great with Cryo-Buffed PHD if given explosive PaP, or classic BOCW **Pain**)*
+- **1911** *(Classic sidearm — pairs great with Cryo-Buffed PHD!)*
 
-### Confirmed Box Wonder Weapon
-- [x] **Blundergat** *(upgradable to **`Kryogat`**)*
-
-### Mystery Box & Wallbuy Pool *(Black Ops Cold War — Curated Starter Roster, Easy to Tweak)*
-- **Assault Rifles:** XM4, AK-47, Krig 6, FARA 83, Groza, C58, QBZ-83
-- **SMGs:** MP5, AK-74u, PPSh-41, MAC-10, Bullfrog, LC10, Milano 821, OTs 9
-- **Tactical Rifles:** AUG, M16, CARV.2, DMR 14
-- **Shotguns:** Gallo SA12 *(SPAS-12)*, Hauer 77, Streetsweeper
-- **LMGs:** Stoner 63, RPD, MG 82, M60
-- **Sniper Rifles:** **Swiss K31** *(authentic Swiss rifle — great Hotel/Station wallbuy!)*, LW3 - Tundra, Pelington 703, ZRG 20mm
-- **Pistols:** 1911, Magnum, Diamatti, AMP63
-- **Launchers / Specials:** M79 Thumper *(insane with Cryo-Buffed PHD!)*, RPG-7, Ballistic Knife *(or Crossbow)*
-- **Tacticals:** *[TBD — e.g. Monkey Bombs, Gersh / Cryo-Singularity Grenade, Kazimir]*
+### Mystery Box Roster (27 Total)
+- **Box Wonder Weapons & Tactical (3):**
+  1. **Blundergat** *(upgradable to **`Kryogat`** at the Lab workbench)*
+  2. **Ray Gun** *(classic `Porter's X2 Ray Gun` — zero splash pain with Cryo-Buffed PHD)*
+  3. **Gersh Device** *(fits Group 935 / Element 115 tech & portal escape during holdouts)*
+- **LMGs (4):**
+  4. **Dingo** *(BO3 stock — certified GOAT)*
+  5. **LSAT** *(BO2 Pack)*
+  6. **RPD** *(BOCW)*
+  7. **Stoner 63** *(BOCW)*
+- **Assault Rifles (4):**
+  8. **AN-94** *(BO2)*
+  9. **Galil** *(BO2)*
+  10. **AK-47** *(BOCW)*
+  11. **MX Garand** *(BO3 stock — brown wood semi-auto rifle, PaP `The Harbinger`, iconic PING!)*
+- **SMGs (6):**
+  12. **PPSh-41** *(BOCW)*
+  13. **MP40** *(BO2/BO3)*
+  14. **MP5** *(BOCW)*
+  15. **AK-74u** *(BOCW)*
+  16. **MAC-10** *(BOCW)*
+  17. **M1927 Thompson** *(BO2/BO3 stock — drum-mag classic, PaP `Speakeasy`!)*
+- **Shotguns (3):**
+  18. **Gallo SA12 *(SPAS-12)*** *(BOCW)*
+  19. **205 Brecci** *(BO3 stock — PaP `Stellar Screech`)*
+  20. **Haymaker 12** *(BO3 stock — full-auto panic shotgun)*
+- **Snipers (2):**
+  21. **Swiss K31** *(BOCW — authentic Swiss rifle, also a Hotel/Station wallbuy)*
+  22. **DSR-50** *(BO2)*
+- **Pistols (3):**
+  23. **Magnum** *(BOCW)*
+  24. **KAP-40** *(BO2)*
+  25. **Marshal 16 Dual-Wield** *(BO3 Zetsubou no Shima stock — PaP `Perun & Veles`)*
+- **Launchers (2):**
+  26. **M79 Thumper** *(BOCW — insane with Cryo-Buffed PHD)*
+  27. **L4 Siege** *(BO3 stock — rapid 4-rocket launcher)*
 

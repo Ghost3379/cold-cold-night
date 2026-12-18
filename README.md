@@ -111,6 +111,12 @@ If modeling mechanical weapons/props in **Fusion 360** instead of Blender:
 
 ---
 
+### 4. Learning & BO3 Mod Tools Tutorial Playlists
+- **BO3 Mapping / Mod Tools Tutorial Playlist #1:** https://youtube.com/playlist?list=PL1rMfOFuHfbNymLALGLkZlqdbWHGiKD_K
+- **BO3 GSC Scripting / Mod Tools Tutorial Playlist #2:** https://youtube.com/playlist?list=PL1rMfOFuHfbMzBHibfla9wyCwdfMao0ou
+
+---
+
 ## Status
 
 **Pre-Production / Planning** — Gathering real-life Scuol location references and finalizing the gameplay design before greyboxing in BO3 Radiant.
