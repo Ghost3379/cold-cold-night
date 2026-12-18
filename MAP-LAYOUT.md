@@ -40,7 +40,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 - **Gondola Arrival & `La Motta` Mountain Station:** Center hub—arriving unlocks **Pack-a-Punch**, with the timber-truss mountain restaurant upstairs.
 - **Underground Cryo-Lab *(under `La Motta`)*:** Entered via the **industrial garage doors underneath the mountain restaurant**, guided by heavy high-voltage cables. Houses the `Subzero Kelvin` workbench & Lab Servers, `Kryogat` conversion bench, Cryo-Freezer, lore collapsed mineshaft, and **Ms. Frozen's** Cryo-Containment Chamber.
 - **The Badlands *(Bottom-Left Wing)*:** Deep-snow ridge behind `La Motta` *(requires PHD against freeze damage)* containing the **ruined Origins Giant Robot** (Ice Staff parts) and the **Field Mixing Chamber** (Element 115 + cryo synthesis / Syringe refill).
-- **Zauberteppich & Ski Lift *(Right Wing)*:** Sloped snow area by the magic carpets / abandoned ski lift—leads toward the **Wolf Bow** quest and hidden mountain cave.
+- **Zauberteppich & Ski Lift *(Right Wing)*:** Sloped snow area by the magic carpets / abandoned ski lift—leads toward the **`Alpine Spirit Bow`** quest and hidden mountain cave.
 
 ### Upper Section Perks (5)
 

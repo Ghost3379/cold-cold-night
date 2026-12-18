@@ -85,26 +85,34 @@
   - Swiping the Service Keycard at the **`SERVICE ONLY`** door reveals what at first looks like an ordinary **ski-resort maintenance workshop** (spare snowcat tracks, tools, metal lockers).
   - *Visual Clue (No Guide Needed):* The heavy high-voltage power cables run straight across the workshop floor and **disappear directly behind a cracked wall / loose metal locker** (with subtle cold draft / sparks leaking out).
   - **Grenade Breach:** Throwing a **grenade / explosive** near the wall blows the locker and false partition away, uncovering a **secret concrete stairway leading straight down into the Underground Cryo-Lab**!
-- *[TBD — Descending into the Underground Cryo-Lab, discovering the Frozen Divinium research, the Badlands Mixing Chamber / Origins Robot, and building the `Subzero Kelvin`]*
+- *[TBD — Descending into the Underground Cryo-Lab, discovering the Frozen Kryo-Divinium research, the Badlands Mixing Chamber / Origins Robot, and building the `Subzero Kelvin`]*
 
 ---
 
-## Chapter 4 — `Ms. Frozen` *(Nora / Subject N-0RA)*
+## Chapter 4 — `Ms. Frozen` *(Nora Vogt / `N-O-R-A`)*
 
-- *[TBD — Encountering Ms. Frozen in the Cryo-Containment Chamber]*
-- **Boss Loop (`*gameplay*`):** Crack the **Frozen Divinium Cryo-Canister on her back** → **`Hold R`** with the **`Subzero Kelvin`** to siphon the leaking Frozen Divinium → **shoot (`LMB`) into the Lab Containment Tanks** *(emptying the entire loaded weapon into the tank)* until all tanks are filled.
-- **Resolution:** Freed from the Divinium overload, **Nora** thanks the crew, **reroutes the power back down to Scuol**, gives them the **missing RhB train part**, and **comes back down the mountain WITH the crew** so nobody gets left behind!
+- **The Cryosleep Malfunction:** Deep inside the Underground Cryo-Lab, the crew finds **Nora Vogt** *(a geology & cryo-science researcher who got buried in a mountain snow accident alongside trace Element 115 and her own bio-cryogenic gel—altering her immune system—after which the lab scientists trapped her in the experimental `V1p4` suit and kept her in cryosleep whenever they weren't experimenting on her)*.
+- **Freeing Nora → Boss Fight:** Seeing that her **cryo-cooling system has thrown an error**, the crew frees her from cryosleep. Waking up **severely dizzy and disoriented**, Nora immediately assumes the armed strangers are the lab scientists coming to run more tests—and **rages out**, triggering the boss fight!
+- **Boss Loop (`*gameplay*`):** Crack the **Frozen Kryo-Divinium canister on her back** → **`Hold R`** with the **`Subzero Kelvin`** to siphon **enough — *NOT all* — Frozen Kryo-Divinium** out of her canister *(draining all of it would kill her)* → **shoot (`LMB`) into the Lab Containment Tanks** *(emptying the entire loaded weapon into the tank)* until all tanks are filled.
+- **Turning Point:** Once her overload drops to safe levels, Nora's head clears—she stops attacking and asks **who the crew actually are, what they're doing here, and where the hell the scientists are**, finally realizing the outbreak happened and they aren't her captors.
 
 ---
 
-## Chapter 5 — Back to Scuol & `3122 Piz Tambo` Electrical Repairs
+## Chapter 5 — A Cure for Nora
+
+- **The Deal:** Now on the same side, the crew helps **Nora Vogt** **find/synthesize a cure** for her Element 115 + bio-cryogenic gel condition (`*gameplay — steps TBD*`).
+- **In Exchange:** Once cured/stabilized, **Nora** reroutes the power grid back down to **Scuol**, hands over the **missing RhB train part**, and **comes back down the mountain WITH the crew** so she can help both them and herself escape town!
+
+---
+
+## Chapter 6 — Back to Scuol & `3122 Piz Tambo` Electrical Repairs
 
 - The crew and **Nora** descend back to the newly lit **Scuol-Tarasp Station**.
 - **Nora** heads into the **Station Control Room** to bring the rail & dispatch systems online while the crew installs her train part and works through **electrical riddles inside/on `3122 Piz Tambo`** (`*gameplay*`).
 
 ---
 
-## Chapter 6 — Loudspeaker Holdout & The Escape Together *(Finale)*
+## Chapter 7 — Loudspeaker Holdout & The Escape Together *(Finale)*
 
 - **The Final Twist:** Just when the team thinks the repairs are done, **Nora clicks in over the Scuol-Tarasp station loudspeaker**: *"Yeah... we've got some trouble with the train systems—give me a few minutes!"*
 - **Final Horde Defense (`*gameplay*`):** Survive a massive final zombie horde swarming the snowy platform while **Nora** clears the final locks from the Station Control Room.

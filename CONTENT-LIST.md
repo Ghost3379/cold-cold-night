@@ -9,19 +9,19 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 ### Main Quest (~40 min — Casual & Readable)
 - [ ] **Turn On Minimal Power** — Flip the Valley Power Switch in Scuol-Tarasp's Power Room; inspect the Grid Map Screen showing power rerouted to Motta Naluns.
 - [ ] **Ascend to Motta Naluns** — Board the powered gondola up to the Mountain Station *(unlocks Pack-a-Punch)*.
-- [ ] **Infiltrate the Underground Cryo-Lab** — Follow the high-voltage conduits underground and uncover the Frozen Divinium experiments.
+- [ ] **Infiltrate the Underground Cryo-Lab** — Follow the high-voltage conduits underground and uncover the Frozen Kryo-Divinium experiments.
 - [ ] **Forge the `Subzero Kelvin`** — Complete the Cryo-Lab workbench & server sequence to claim the Hero Wonder Weapon.
-- [ ] **Free `Ms. Frozen` *(Subject N-0RA)*** — Survive the 3-phase Cryo-Containment encounter and siphon the unstable Frozen Divinium out of her *without killing her*.
+- [ ] **Free `Ms. Frozen` *(Subject N-0RA)*** — Survive the 3-phase Cryo-Containment encounter and siphon the unstable Frozen Kryo-Divinium out of her *without killing her*.
 - [ ] **Restore Power & Escape on the RhB Train** — Take Ms. Frozen's train part back down to the newly powered Scuol-Tarasp Station, repair the locomotive, survive the boarding holdout, and escape through the alpine tunnel.
 
 ### Wonder Weapon Quests (4-Player Co-Op)
-- [ ] **`Subzero Kelvin` *(Core)*** — Inject Frozen Divinium at the Lab Workbench → activate Lab Servers in sequence → servers burn out → claim weapon.
-- [ ] **`Blundergat` → `Kryogat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Frozen Divinium Syringe at the conversion bench.
+- [ ] **`Subzero Kelvin` *(Core)*** — Inject Frozen Kryo-Divinium at the Lab Workbench → activate Lab Servers in sequence → servers burn out → claim weapon.
+- [ ] **`Blundergat` → `Kryogat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Kryo-Divinium Syringe at the conversion bench.
 - [ ] **`Ice Staff` *(Stretch Goal)*** — Fill Cryo-Canister & freeze it in the Lab Freezer for a few rounds → scavenge 2 parts from the ruined Origins Robot in the Badlands → combine with Ice Crystal.
-- [ ] **`Wolf Bow` *(Stretch Goal)*** — Find old bow by abandoned ski lift → dip in Frozen Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden mountain cave.
+- [ ] **`Alpine Spirit Bow` *(Stretch Goal)*** — Find old bow by abandoned ski lift → dip in Frozen Kryo-Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden mountain cave.
 
 ### Side Quests & Easter Eggs
-- [ ] **Quick Revive Refuel** — Refill the Lab Quick Revive machine with Frozen Divinium after 3 buys to unlock 3 more buys per player.
+- [ ] **Quick Revive Refuel** — Refill the Lab Quick Revive machine with Frozen Kryo-Divinium after 3 buys to unlock 3 more buys per player.
 - [ ] **Musical Easter Egg** — *[TBD — 3 hidden interactables around Scuol / Lab]*
 - [ ] ***Cold, Cold Heart* Lore Nods** — *[TBD — hidden cryo-lab props / memos]*
 
@@ -32,15 +32,15 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 | Item | Category | Where Found / Obtained | Used For |
 | :--- | :--- | :--- | :--- |
 | **Service Keycard** | Main Quest | Dead service technician inside a parked **PistenBully** *(garage under `La Motta`)* | Unlocks the **`SERVICE ONLY`** door into the Underground Cryo-Lab |
-| **Frozen Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Kryogat`, `Quick Revive` refuel, and cryo-quest steps |
+| **Kryo-Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Kryogat`, `Quick Revive` refuel, and cryo-quest steps |
 | **RhB Traction Core / Train Part** | Main Quest | Gifted by **Ms. Frozen** after freeing her | Repairs the red RhB locomotive at Scuol-Tarasp Station |
 | **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
 | **Cooling Case** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
-| **Cryo-Canister** | WW Quest | Underground Cryo-Lab | Filled with Frozen Divinium & placed in Lab Freezer to make the **Ice Crystal** |
+| **Cryo-Canister** | WW Quest | Underground Cryo-Lab | Filled with Frozen Kryo-Divinium & placed in Lab Freezer to make the **Ice Crystal** |
 | **Ice Crystal** | WW Quest | Lab Cryo-Freezer *(after freezing a few rounds)* | Core crystal for assembling the **Ice Staff** |
 | **Origins Robot Staff Part #1** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
 | **Origins Robot Staff Part #2** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
-| **Weathered Base Bow** | WW Quest | Near the old abandoned ski lift *(Motta Naluns)* | Dipped in Frozen Divinium to start the **Wolf Bow** hunt |
+| **Weathered Base Bow** | WW Quest | Near the old abandoned ski lift *(Motta Naluns)* | Dipped in Frozen Kryo-Divinium to start the **`Alpine Spirit Bow`** hunt |
 
 *(Additional Main Quest pickups such as Valley Power / Gondola fuses or Train relays: `[TBD]`)*
 
@@ -58,9 +58,9 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 | 4 | **Stamin-Up** | Sprint speed & endurance for valley/mountain traversal | **Upper:** Zauberteppich |
 | 5 | **Widow's Wine** | Defensive web-grenade stun & blast on hit | **Lower:** Inside Hotel Belaval Restaurant |
 | 6 | **Electric Cherry** | Electric reload shockwave *(power-grid theme)* | **Lower:** Valley Power Room *(near RhB)* |
-| 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Divinium pits & Badlands deep snow) | **Lower:** Before entering Gondola |
-| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Divinium after 3 buys | **Upper:** Underground Cryo-Lab |
-| 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Divinium**; cold Divinium mist chills you so zombies can't sense your heat | **Upper:** Main Underground Cryo-Lab |
+| 7 | **PHD Flopper / Slider** | **Buffed:** Negates fall/explosive damage **+ immune to freeze damage** (Frozen Kryo-Divinium pits & Badlands deep snow) | **Lower:** Before entering Gondola |
+| 8 | **Quick Revive** | **Buffed & Refuelable:** Faster co-op revives **+ 1× self-revive in Co-Op**; refuelable with Frozen Kryo-Divinium after 3 buys | **Upper:** Underground Cryo-Lab |
+| 9 | **Vulture Aid** | **Cryo-Rework:** Highlights perks/box/wallbuys + **Frozen Kryo-Divinium**; cold Divinium mist chills you so zombies can't sense your heat | **Upper:** Main Underground Cryo-Lab |
 | 10 | **Mule Kick** | **QoL Rework:** Icon **glows** when 3rd gun is equipped; **Weapon Stashes** let you reorder or share guns with teammates; **kept on revive** | **Upper:** Badlands Mixing Chamber |
 
 *(GobbleGum Machine: **Lower** — Outdoor Bar; additional spots TBD.)*
@@ -71,10 +71,10 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 
 | # | Weapon | Pack-a-Punch Name | Scope | Special Mechanic |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Fires an icy orb w/ bluish trail (insta-kill through Rd 25+ & fast splash freeze); `Hold R` siphons Frozen Divinium from zombies (and Ms. Frozen) without zooming; `Melee` forward ice-pick bayonet stab |
-| 2 | **`Blundergat` → `Kryogat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Divinium; heavy cryo-buckshot + freezing floor frost zones |
+| 1 | **`Subzero Kelvin`** | **`Infused Subzero Kelvin`** | **Core (Hero)** | Fires an icy orb w/ bluish trail (insta-kill through Rd 25+ & fast splash freeze); `Hold R` siphons Frozen Kryo-Divinium from zombies (and Ms. Frozen) without zooming; `Melee` forward ice-pick bayonet stab |
+| 2 | **`Blundergat` → `Kryogat`** | *[TBD — e.g. `Subzero Sweeper`]* | **Core** | Box Blundergat infused with Frozen Kryo-Divinium; heavy cryo-buckshot + freezing floor frost zones |
 | 3 | **`Ice Staff`** | **`Ull's Arrow`** *(classic)* | **Stretch (Co-Op)** | Glacier blizzard AoE & area denial |
-| 4 | **`Wolf Bow`** | **`Kreeaho'ahm nal Ahmhogaroc`** *(classic)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer & knockback |
+| 4 | **`Alpine Spirit Bow`** | *[TBD]* | **Stretch (Co-Op)** | Grounded dark-wood & blackened-iron alpine spirit bow *(no DE Wolf King gold)*; restrained icy-cyan arrow unleashes a spectral alpine wolf & frost wave |
 
 ---
 
