@@ -8,7 +8,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 
 ## 1. Lower Section — Scuol-Tarasp Valley (Acts 1 & 5)
 
-![Lower Section Map Border & Key Landmarks](refs/layout-sketches/lower-section-map.jpg)
+![Lower Section Map Border & Key Landmarks](../refs/layout-sketches/lower-section-map.jpg)
 
 ### Key Areas & Flow
 - **Hotel Belaval *(Spawn)*:** Bottom-right hub—puts players right between **Scuol-Tarasp Station** (left) and the **Gondola Valley Station** (straight north). Includes the lobby, inside restaurant, and outdoor bar area.
@@ -19,7 +19,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 
 ### Lower Section Perks (5) & Machines
 
-![Lower Section Perks](refs/layout-sketches/lower-section-perks.jpg)
+![Lower Section Perks](../refs/layout-sketches/lower-section-perks.jpg)
 
 | Machine | Location |
 | :--- | :--- |
@@ -34,7 +34,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 
 ## 2. Upper Section — Motta Naluns & Underground Lab (Acts 2–4)
 
-![Upper Section Map Border & Key Landmarks](refs/layout-sketches/upper-section-map.jpg)
+![Upper Section Map Border & Key Landmarks](../refs/layout-sketches/upper-section-map.jpg)
 
 ### Key Areas & Flow
 - **Gondola Arrival & `La Motta` Mountain Station:** Center hub—arriving unlocks **Pack-a-Punch**, with the timber-truss mountain restaurant upstairs.
@@ -44,7 +44,7 @@ Visual overview of the playable borders, key landmarks, and balanced **5 / 5 per
 
 ### Upper Section Perks (5)
 
-![Upper Section Perks](refs/layout-sketches/upper-section-perks.jpg)
+![Upper Section Perks](../refs/layout-sketches/upper-section-perks.jpg)
 
 | Perk | Location |
 | :--- | :--- |

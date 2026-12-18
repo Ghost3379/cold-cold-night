@@ -44,9 +44,9 @@ Find a way up the gondola, uncover what's hiding beneath the peaks, restore powe
 | :--- | :--- |
 | [`PLAN.md`](PLAN.md) | Full design bible, gameplay systems, boss fight, and production milestones *(contains full spoilers)* |
 | [`STORY.md`](STORY.md) | Character backstories and chapter-by-chapter narrative flow driving the Easter Egg progression |
-| [`MAP-LAYOUT.md`](MAP-LAYOUT.md) | Visual map borders, Lower/Upper section zone breakdown, and perk layout sketches |
+| [`map/MAP-LAYOUT.md`](map/MAP-LAYOUT.md) | Visual map borders, Lower/Upper section zone breakdown, and perk layout sketches *(plus raw `.concepts` sketch in [`map/`](map/))* |
 | [`CONTENT-LIST.md`](CONTENT-LIST.md) | Master list of quests, pickup items, perks, Mystery Box weapons, and special Wonder Weapons |
-| [`custom-stuff/`](custom-stuff/) | Custom Wonder Weapons, boss character concepts, engineering specs, and modeling refs ([`subzero-kelvin/`](custom-stuff/subzero-kelvin/), [`kryogat/`](custom-stuff/kryogat/), [`alpine-spirit-bow/`](custom-stuff/alpine-spirit-bow/), [`ms-frozen/`](custom-stuff/ms-frozen/)) |
+| [`custom-stuff/`](custom-stuff/) | Custom Wonder Weapons, boss character & prop concepts, specs, and modeling refs ([`subzero-kelvin/`](custom-stuff/subzero-kelvin/), [`kryogat/`](custom-stuff/kryogat/), [`kryo-divinium-syringe/`](custom-stuff/kryo-divinium-syringe/), [`ice-staff/`](custom-stuff/ice-staff/), [`alpine-spirit-bow/`](custom-stuff/alpine-spirit-bow/), [`ms-frozen/`](custom-stuff/ms-frozen/)) |
 | [`refs/`](refs/) | Aerial Google Earth maps, layout sketches, and real-life Scuol reference photography |
 
 ---
@@ -246,6 +246,43 @@ LAYOUT:
   3. Cryo-Motor Compressor Unit (far right): Compact industrial electric/pneumatic Cryo-Motor bolted to a steel baseplate — matte dark-gunmetal motor housing with bare copper cooling coils, weathered dark-red spoked flywheel and belt pulley, and a small analog pressure gauge.
 - Bottom-left inset (non-overlapping): Standalone detached Cryo-Motor pickup prop (3/4 view).
 - Bottom-right inset (non-overlapping): Standalone reusable Kryo-Divinium Syringe extraction vial prop (machined dark-gunmetal and bare copper Swiss lab syringe with a frosted glass chamber filled with glowing pale icy-cyan Frozen Kryo-Divinium).
+```
+
+</details>
+
+<details>
+<summary><strong>Nora Vogt (Cured / Post-Chapter 5) — Final Concept Art Prompt (Click to Expand)</strong></summary>
+
+```text
+Ultra-sharp AAA video game character concept sheet ("Nora Vogt — Cured / Post-Chapter 5 Unarmored Look") on a matte dark neutral charcoal studio background (#1A1C1E to #262A2E), realistic PBR studio lighting, NO watermarks or floating UI text.
+
+LAYOUT:
+- Two full-body grounded 3/4 views side-by-side (front-left 3/4 on left, back-right 3/4 on right), standing firmly on both feet with zero floating and zero frost/mist.
+
+DETAILS:
+- Exact same woman (Nora Vogt) from the armored V1p4 sheet, completely unmasked with healthy pale-warm Swiss skin, clear natural blue-grey human eyes, calm confident expression, and shoulder-length tousled dark wavy hair.
+- Wearing ONLY the exact fitted matte dark slate-blue quilted technical cryo-undersuit from underneath her V1p4 armor, with the heavy front zipper modestly partway open at the collar/upper chest and a crisp white "N-O-R-A" stencil on her left upper sleeve.
+- Keeps her matte-black AustriAlpin COBRA quick-release tactical belt buckle (twin brass side ears), dark waist & thigh utility pouches with leg harness straps, bare natural human hands, and rugged dark alpine boots — completely stripped of all cryo-armor, mask, ear cups, backpack, gauntlets, gloves, and pneumatic leg hoses.
+```
+
+</details>
+
+<details>
+<summary><strong>Kryo-Divinium Syringe — Final Concept Art Prompt (Click to Expand)</strong></summary>
+
+```text
+Ultra-sharp AAA FPS 3-view CAD prop concept sheet ("Kryo-Divinium Syringe" — tactical Swiss Cryo-Lab auto-injector inspired by Batman's Arkham Asylum/Knight auto-injector) on a matte dark neutral charcoal studio background (#1A1C1E to #262A2E), realistic PBR materials, restrained icy-cyan lighting, ZERO text, ZERO watermarks, ZERO hands.
+
+LAYOUT (3 Clean Non-Overlapping Views):
+- Left: 3/4 Charged/Full hero view (knurled plunger up, 3 glowing icy-blue horizontal fill-level slits, frosted side peek window, extended stainless needle).
+- Center: Clean flat orthographic side profile (ready to trace directly in Fusion 360 / CAD).
+- Right: Empty/Uncharged state (plunger pressed down, 3 unlit dark slits, empty dark glass, needle retracted).
+
+INDUSTRIAL DESIGN & MATERIALS:
+- Armored faceted rectangular/octagonal matte dark-gunmetal CNC titanium body with hex fasteners, wide angular flared top finger-flange, and knurled cylindrical thumb plunger cap.
+- 3 crisp recessed horizontal illuminated bar slits down the front chamfered spine glowing restrained icy-cyan (diegetic 3-dose charge indicator), flanked by narrow recessed side viewing windows revealing the frosted borosilicate Frozen Kryo-Divinium core inside.
+- Flush miniature thermoelectric Peltier cooler module mounted on the lower handle flanks (matching Subzero Kelvin's hardware family: bare metallic copper busbar framing with tiny hex bolts, machined dark-gunmetal micro-cooling fins, and pale ceramic thermal insulator seam trim — keeping the core subzero inside and handle warm outside).
+- Lower tapered bare metallic copper finned cryogenic heat-sink collar with realistic white hoarfrost and a heavy-gauge retractable stainless-steel extraction/injection needle.
 ```
 
 </details>

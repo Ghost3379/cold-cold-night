@@ -97,7 +97,9 @@ Four complete strangers from four different crews who happen to be in **Hotel Be
 ## 5. Gameplay Systems (To Be Designed)
 
 ### Core Map Tool: The **Kryo-Divinium Syringe** *(Reusable Quest Item — Zetsubou Bucket Style)*
-- **Concept:** A sleek Swiss lab **Cryo-Syringe / Extraction Vial** found in the Underground Lab / Badlands Mixing Chamber—functioning similarly to the **Bucket in *Zetsubou no Shima*** (one reusable map-wide liquid-carrying tool, minus the tedious plant-watering chores!) that can be **refilled with Frozen Kryo-Divinium** at the **Badlands Mixing Chamber** *(near the ruined Origins Robot)* or piped cryo-vats in the Lab.
+- **Full Concept & Spec:** [`custom-stuff/kryo-divinium-syringe/kryo-divinium-syringe_concept.md`](custom-stuff/kryo-divinium-syringe/kryo-divinium-syringe_concept.md)
+- **Concept:** A sleek **Arkham-inspired tactical auto-injector** *(with **3 glowing icy-blue fill-level slits = 3 uses/doses per refill** and a lower-handle Peltier cooler keeping it subzero inside & warm outside)*—functioning similarly to the **Bucket in *Zetsubou no Shima*** (one reusable map-wide liquid-carrying tool, minus the tedious plant-watering chores!).
+- **How to Get It:** Visually laid out as **4 syringes on a table inside the Underground Cryo-Lab**—scripted as an **infinite pickup** for any player who doesn't have one yet *(so late-joining co-op teammates never get locked out)*, and **refillable with Frozen Kryo-Divinium** at piped Lab cryo-vats or the **Badlands Mixing Chamber** *(near the ruined Origins Robot)*.
 - **Why It's Smart (Design + BO3 Scripting):** One shared, easy-to-script mechanic (`has_frozen_divinium`) ties together the **Main Quest**, **Wonder Weapon upgrades**, and **Side Easter Eggs** without HUD clutter or redundant scripting:
   - Fuel the **`Subzero Kelvin`** prototype core.
   - Infuse the **`Blundergat` → `Kryogat`** conversion kit.
@@ -110,7 +112,7 @@ Four complete strangers from four different crews who happen to be in **Hotel Be
 | :--- | :--- | :--- | :--- | :--- |
 | **#1 (Hero)** | **`Subzero Kelvin`** *(PaP: `Infused Subzero Kelvin`)* | **Core** | Icy-orb cryo pistol (insta-kill Rd 25+ & fast splash freeze) + `Hold R` Divinium Siphon + forward ice-pick stab | Inject Frozen Kryo-Divinium at Lab Workbench → activate Lab Servers in sequence → servers burn out, claim weapon |
 | **#2** | **`Blundergat` → `Kryogat`** | **Core** | Heavy close-quarters cryo-shotgun *(Mob/Wanted homage)* | Pull `Blundergat` from Box → find **Cryo-Motor** + **Cooling Case** → infuse with **Kryo-Divinium Syringe** |
-| **#3** | **Ice Staff** *(Origins)* | **Stretch (Co-Op)** | Blizzard AoE & area denial | Freeze Divinium canister in Lab Freezer (few rounds) → scavenge 2 parts from a **ruined Origins Robot** at map edge → combine with Ice Crystal |
+| **#3** | **Ice Staff** *(Origins classic)* | **Stretch (Co-Op)** | Blizzard AoE & area denial | Find all 3 parts inside the **ruined Origins Robot** (Badlands) → inject **3 loads** of Frozen Kryo-Divinium into the Lab Crystal Synthesizer & wait a few rounds → claim at the nearby Staff Holder in the same room |
 | **#4** | **Alpine Spirit Bow** *(Wolf Bow reimagined)* | **Stretch (Co-Op)** | Spectral alpine wolf lane clearer | Find old bow near abandoned ski lift → dip in Frozen Kryo-Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden cave |
 
 *(Note: Intentionally skipping a Tomahawk / Skull-catching quest to avoid map bloat and keep the Swiss Cryo-Lab identity tight.)*
@@ -140,11 +142,13 @@ Four complete strangers from four different crews who happen to be in **Hotel Be
   2. Find the **Cryo-Motor** and **Cooling Case** around Scuol / the Lab.
   3. Refill your **Kryo-Divinium Syringe** in the Underground Lab and inject it at the conversion bench to forge the **`Kryogat`**.
 
-#### Co-Op Stretch Goal #3: `Ice Staff`
+#### Co-Op Stretch Goal #3: `Ice Staff` *(Classic Origins Design)*
+- **Full Quest & Spec:** [`custom-stuff/ice-staff/ice-staff_concept.md`](custom-stuff/ice-staff/ice-staff_concept.md)
 - **Quest:**
-  1. Fill a **Cryo-Canister** with Frozen Kryo-Divinium and place it inside the Lab's **Cryo-Freezer** for **a few rounds** to crystallize into the **Ice Crystal**.
-  2. While waiting, venture out into the freezing deep-snow **"Badlands"** at the edge of the map *(where **PHD** protects you from freeze damage!)* to explore the **ruined, snow-buried Origins Giant Robot** and scavenge the **2 remaining Staff parts**.
-  3. Retrieve the frozen **Ice Crystal** from the freezer and assemble the **Ice Staff**.
+  1. Venture out into the freezing deep-snow **"Badlands"** *(where Cryo-Buffed **PHD** protects you from freeze damage!)* and scavenge **all 3 Ice Staff parts** inside/around the **ruined, snow-buried Origins Giant Robot**.
+  2. In a dedicated room of the **Underground Cryo-Lab**, inject **all 3 loads of Frozen Kryo-Divinium** *(1 full `3/3` `Kryo-Divinium Syringe`!)* into the **Ice Crystal Synthesis Machine** *(crystal shell)* and start the machine.
+  3. Wait **a few rounds** while the machine forms the **Ice Crystal**.
+  4. Walk over to the **nearby Ice Staff Holder in the very same room as the crystal shell** to assemble and claim the classic *Origins* **`Ice Staff`**!
 
 #### Co-Op Stretch Goal #4: `Alpine Spirit Bow`
 - **Full Concept & Lore Spec:** [`custom-stuff/alpine-spirit-bow/alpine_spirit_bow_concept.md`](custom-stuff/alpine-spirit-bow/alpine_spirit_bow_concept.md) *(grounded Swiss alpine relic tied to an older Engadin legend separate from the Kryo-Lab—zero gold, dark wood & blackened iron, restrained icy-cyan spirit arrow)*.

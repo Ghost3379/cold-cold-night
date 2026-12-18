@@ -17,7 +17,7 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 ### Wonder Weapon Quests (4-Player Co-Op)
 - [ ] **`Subzero Kelvin` *(Core)*** — Inject Frozen Kryo-Divinium at the Lab Workbench → activate Lab Servers in sequence → servers burn out → claim weapon.
 - [ ] **`Blundergat` → `Kryogat` *(Core)*** — Pull Blundergat from Mystery Box → collect Cryo-Motor & Cooling Case → infuse with Kryo-Divinium Syringe at the conversion bench.
-- [ ] **`Ice Staff` *(Stretch Goal)*** — Fill Cryo-Canister & freeze it in the Lab Freezer for a few rounds → scavenge 2 parts from the ruined Origins Robot in the Badlands → combine with Ice Crystal.
+- [ ] **`Ice Staff` *(Stretch Goal)*** — Scavenge all 3 parts inside the ruined Origins Robot (Badlands) → inject **3 loads of Frozen Kryo-Divinium** *(1 full `3/3` syringe)* into the Lab Crystal Synthesizer & wait a few rounds → assemble at the nearby Staff Holder in the same room.
 - [ ] **`Alpine Spirit Bow` *(Stretch Goal)*** — Find old bow by abandoned ski lift → dip in Frozen Kryo-Divinium → direct-hit zombies for hungry Ghost Wolves → bow breaks → follow howling wolf to hidden mountain cave.
 
 ### Side Quests & Easter Eggs
@@ -32,14 +32,12 @@ Quick-reference inventory of every **Quest**, **Pickup Item**, **Perk**, **Myste
 | Item | Category | Where Found / Obtained | Used For |
 | :--- | :--- | :--- | :--- |
 | **Service Keycard** | Main Quest | Dead service technician inside a parked **PistenBully** *(garage under `La Motta`)* | Unlocks the **`SERVICE ONLY`** door into the Underground Cryo-Lab |
-| **Kryo-Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab *(refillable at the Badlands Mixing Chamber / Lab vats)* | Fuels `Subzero Kelvin`, `Kryogat`, `Quick Revive` refuel, and cryo-quest steps |
-| **RhB Traction Core / Train Part** | Main Quest | Gifted by **Ms. Frozen** after freeing her | Repairs the red RhB locomotive at Scuol-Tarasp Station |
+| **Kryo-Divinium Syringe** | Reusable Core Tool | Underground Cryo-Lab supply table *(4 laid out visually, infinite pickup for co-op; 3 doses per refill at Lab vats / Badlands Mixing Chamber)* | Fuels `Subzero Kelvin`, `Kryogat`, `Ice Staff` crystal synthesizer, `Quick Revive` refuel, and cryo-quest steps |
+| **RhB Traction Core / Train Part** | Main Quest | Gifted by **Nora Vogt (`Ms. Frozen`)** after curing/allied | Repairs the red RhB locomotive at Scuol-Tarasp Station |
 | **Cryo-Motor** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
 | **Cooling Case** | WW Upgrade | Scuol / Underground Lab *(TBD exact spot)* | Converts `Blundergat` → `Kryogat` |
-| **Cryo-Canister** | WW Quest | Underground Cryo-Lab | Filled with Frozen Kryo-Divinium & placed in Lab Freezer to make the **Ice Crystal** |
-| **Ice Crystal** | WW Quest | Lab Cryo-Freezer *(after freezing a few rounds)* | Core crystal for assembling the **Ice Staff** |
-| **Origins Robot Staff Part #1** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
-| **Origins Robot Staff Part #2** | WW Quest | Ruined Origins Giant Robot *(The Badlands)* | Assembling the **Ice Staff** |
+| **Ice Staff Parts (×3)** | WW Quest | Inside the **ruined Origins Giant Robot** *(The Badlands)* | Assembling the classic *Origins* **Ice Staff** |
+| **Ice Crystal** | WW Quest | Lab **Crystal Synthesis Machine** *(crystal shell — after injecting 3 loads of Frozen Kryo-Divinium & waiting a few rounds)* | Core crystal placed at the nearby **Staff Holder** in the same room to claim the **Ice Staff** |
 | **Weathered Base Bow** | WW Quest | Near the old abandoned ski lift *(Motta Naluns)* | Dipped in Frozen Kryo-Divinium to start the **`Alpine Spirit Bow`** hunt |
 
 *(Additional Main Quest pickups such as Valley Power / Gondola fuses or Train relays: `[TBD]`)*

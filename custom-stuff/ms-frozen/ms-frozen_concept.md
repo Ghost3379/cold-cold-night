@@ -11,7 +11,7 @@
 ## 1. Identity & Lore — Nora Vogt
 - **Real Name:** **Nora Vogt** *(Tag / Suit Insignia: **`N-O-R-A`**)*
 - **Suit Prototype Revision:** **`V1p4`** *(First-generation suit, Prototype 4 — visibly unfinished, exposed, and experimental)*
-- **Background:** Nora Vogt was a scientist researching **geology and cryo-science** in the Engadin Alps. During one of her mountain expeditions, an **accident buried her beneath the snow**. Unbeknownst to her, the snowpack contained trace amounts of **Element 115**, and she was carrying small samples of a **bio-cryogenic gel** in her field pack.
+- **Background:** Nora Vogt was a brilliant Swiss scientist researching **geology, cryo-science, and climate change / CO2 reduction** in the Engadin Alps—she even designed a **theoretical prototype using cryogenics and Element 115 to split CO2 into clean energy** *(which also explains why she knows her way around Scuol's power grid and `3122 Piz Tambo`'s electrical systems!)*. During one of her mountain expeditions, an **accident buried her beneath the snow**. Unbeknownst to her, the snowpack contained trace amounts of **Element 115**, and she was carrying small samples of a **bio-cryogenic gel** in her field pack.
 - **The Mutation:** Exposed to both **Element 115** and the **bio-cryogenic gel** while buried, Nora's **immune system and physiology were permanently altered**.
 - **Captivity & Cryosleep:** When she was rescued and brought back, the underground lab's scientists cared far more about studying the mutation's effects than healing her. They sealed her inside the experimental **`V1p4`** cryo-suit to keep her alive and run tests on her—and **whenever they didn't need her, they put her back into cryosleep** to keep her subdued and make sure nothing went wrong.
 - **Why She Floats (BO3 Element 115 Anti-Gravity):** Just like the anti-gravity chambers in *Der Eisendrache*, localized **Element 115** creates a low-gravity field around Nora—fed by a dedicated Element 115 canister on her backpack—allowing her to hover and glide mid-air while overloaded.
@@ -50,6 +50,16 @@ Stripped-down **open tubular gunmetal exoskeleton frame** deliberately exposing 
 
 ---
 
+## 2.5 Post-Chapter 5 Unarmored Look (Cured Nora Vogt)
+
+<p align="center">
+  <img src="nora-vogt-cured-final.jpg" alt="Nora Vogt (Cured / Post-Chapter 5) — Final Concept Sheet" width="95%">
+</p>
+
+- Once cured in **Chapter 5**, Nora strips off the heavy `V1p4` armor plates, open-frame backpack, H2O cryo-respirator mask, gauntlets, gloves, and pneumatic leg hoses—finally standing grounded on both feet in her exact **dark slate-blue quilted cryo-undersuit** *(front zipper modestly partway open at the collar, shoulder-length tousled dark hair, `N-O-R-A` sleeve stencil, AustriAlpin COBRA belt buckle, utility pouches, and alpine boots)* as she heads back down to Scuol with the crew to escape aboard `3122 Piz Tambo`.
+
+---
+
 ## 3. Boss Fight Gameplay Loop *(Draft)*
 1. **Malfunctioning Cryosleep Release:** Players find Nora's cryosleep cooling unit throwing a system error and free her—waking up dizzy, she mistakes the crew for the lab scientists and attacks.
 2. **Bullet-Freeze Intercept *(Why Front Gunfire Fails)*:** Just like Jason Todd shooting Batman's Batarang out of the air in *Arkham Knight*, firing standard bullets at Nora from the front fails because she **snaps off a quick short freeze-shot** from her right Kryo-Blaster gauntlet to freeze/intercept incoming rounds mid-air—naturally pushing players to **flank her or bait her dash** to hit her exposed rear canister!
@@ -61,6 +71,7 @@ Stripped-down **open tubular gunmetal exoskeleton frame** deliberately exposing 
 ---
 
 ## 4. Production Checklist
-- [x] Lock final concept art (`custom-stuff/ms-frozen/ms-frozen-concept-final.jpg`) — v5 locked with H2O mask + ear cups, slim neck gaiter, single top-flap Kryo-Blaster + right-only red laser + index-finger button, COBRA belt buckle, 3-system open backpack (Frozen Kryo-Divinium + BO3 blue Element 115 + mini air compressor), and mag-lock/pneumatic-nozzle boots
+- [x] Lock final armored boss concept art (`custom-stuff/ms-frozen/ms-frozen-concept-final.jpg`) — v5 locked with H2O mask + ear cups, slim neck gaiter, single top-flap Kryo-Blaster + right-only red laser + index-finger button, COBRA belt buckle, 3-system open backpack (Frozen Kryo-Divinium + BO3 blue Element 115 + mini air compressor), and mag-lock/pneumatic-nozzle boots
+- [x] Lock final cured / unarmored concept art (`custom-stuff/ms-frozen/nora-vogt-cured-final.jpg`) — exact `V1p4` undersuit continuity with shoulder-length hair, COBRA belt, pouches, and grounded boots
 - [ ] Finalize Nora's exact boss-fight phase tuning, Chapter 5 Cure quest & dialogue beats in [`../../STORY.md`](../../STORY.md)
 - [ ] 3D Character & `V1p4` Suit Modeling / Rigging for BO3

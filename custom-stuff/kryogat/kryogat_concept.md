@@ -41,6 +41,6 @@
 ## 4. Production Checklist
 - [x] Lock final weapon concept art (`custom-stuff/kryogat/kryogat-concept-final.jpg`) & archive prompt in [`../../README.md`](../../README.md)
 - [x] Lock **Kryogat Conversion Kit** workbench machinery & pickup props (`custom-stuff/kryogat/kryogat-conversion-kit-final.jpg`)
-- [ ] Finalize Pack-a-Punch name & exact Conversion Bench part locations in [`../../MAP-LAYOUT.md`](../../MAP-LAYOUT.md)
+- [ ] Finalize Pack-a-Punch name & exact Conversion Bench part locations in [`../../map/MAP-LAYOUT.md`](../../map/MAP-LAYOUT.md)
 - [ ] 3D Conversion Kit Modeling / Texturing for BO3
 
